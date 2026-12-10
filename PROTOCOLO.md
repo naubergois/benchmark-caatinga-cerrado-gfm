@@ -67,7 +67,7 @@ São 300–600 unidades ouro, com alocação de **mínimo de 40–50 por estrato
 - **Nuvem e fumaça:** são poucas na estação seca. Usa-se a máscara SCL, e as unidades sem par válido ficam como "não interpretável" e entram como não-resposta no estimador.
 - **Novidade:** fazer busca sistemática antes da submissão.
 - **Licenças:** CC-BY no AlphaEarth e no ImpactMesh. Conferir as licenças do MapBiomas, do Prithvi e do TerraMind antes de publicar os pesos.
-- **Acesso:** MapBiomas e AlphaEarth oficial dependem do GEE (ver `ENVIRONMENT.md`, Bloqueios).
+- **Acesso:** MapBiomas e AlphaEarth oficial dependem do GEE. Desde 10/12/2026 o acesso usa o projeto Cloud `benchmark-caatinga-cerrado`, registrado no Earth Engine para uso **não comercial** (nível Comunidade, sem billing); ver `ENVIRONMENT.md`.
 
 ## 8. Entregáveis abertos
 O código, o conjunto ouro (coordenadas, rótulos, estratos e pesos), os rótulos prata com procedência, os pesos LoRA e as tabelas de custo vão para Zenodo e Hugging Face. Revistas-alvo: RSE → ISPRS J → IEEE TGRS/JAG. Communications Earth & Environment entra se a área "escondida" for expressiva.

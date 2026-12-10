@@ -51,11 +51,15 @@
     "modis": 31
    },
    "mapbiomas_gcs_erro": "MapBiomas GCS indisponível (https://storage.googleapis.com/mapbiomas-public/initiatives/brasil/collection_10/fire-col5/mapbiomas_fire_collection5_monthly_burned_v1/burned_monthly_2024.tif): HTTP response code: 403",
-   "mapbiomas_gee_erro": "~/.config/earthengine/credentials inexistente (rodar earthengine authenticate)",
-   "mapbiomas_fogo": "bloqueado: GCS 403 e GEE sem credencial",
+   "mapbiomas_fogo": "ok_gee (benchmark-caatinga-cerrado, col5.1 mensal 2024)",
    "alphaearth": {
     "status": "ok",
     "valid_frac": 1.0
+   },
+   "mapbiomas_gee": {
+    "px10m_queimado_janela": 287513,
+    "frac_queimado_janela": 0.27419376373291016,
+    "iou_mapbiomas_mcd64a1": 0.47274696988268883
    }
   },
   "pilot_pi_2024": {
@@ -106,11 +110,15 @@
     "modis": 110
    },
    "mapbiomas_gcs_erro": "MapBiomas GCS indisponível (https://storage.googleapis.com/mapbiomas-public/initiatives/brasil/collection_10/fire-col5/mapbiomas_fire_collection5_monthly_burned_v1/burned_monthly_2024.tif): HTTP response code: 403",
-   "mapbiomas_gee_erro": "~/.config/earthengine/credentials inexistente (rodar earthengine authenticate)",
-   "mapbiomas_fogo": "bloqueado: GCS 403 e GEE sem credencial",
+   "mapbiomas_fogo": "ok_gee (benchmark-caatinga-cerrado, col5.1 mensal 2024)",
    "alphaearth": {
     "status": "ok",
     "valid_frac": 1.0
+   },
+   "mapbiomas_gee": {
+    "px10m_queimado_janela": 423618,
+    "frac_queimado_janela": 0.4039936065673828,
+    "iou_mapbiomas_mcd64a1": 0.7394673675225889
    }
   },
   "pilot_ce_2024": {
@@ -163,13 +171,18 @@
     "modis": 20
    },
    "mapbiomas_gcs_erro": "MapBiomas GCS indisponível (https://storage.googleapis.com/mapbiomas-public/initiatives/brasil/collection_10/fire-col5/mapbiomas_fire_collection5_monthly_burned_v1/burned_monthly_2024.tif): HTTP response code: 403",
-   "mapbiomas_gee_erro": "~/.config/earthengine/credentials inexistente (rodar earthengine authenticate)",
-   "mapbiomas_fogo": "bloqueado: GCS 403 e GEE sem credencial",
+   "mapbiomas_fogo": "ok_gee (benchmark-caatinga-cerrado, col5.1 mensal 2024)",
    "alphaearth": {
     "status": "ok",
     "valid_frac": 1.0
+   },
+   "mapbiomas_gee": {
+    "px10m_queimado_janela": 75816,
+    "frac_queimado_janela": 0.07230377197265625,
+    "iou_mapbiomas_mcd64a1": 0.3268740072020528
    }
   }
  },
- "finished": "2026-12-10 18:38:28 -0300"
+ "finished": "2026-12-10 18:38:28 -0300",
+ "mapbiomas_update": "2026-12-10 19:17:27 -0300"
 }

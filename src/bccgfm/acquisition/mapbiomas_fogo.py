@@ -10,7 +10,8 @@ Duas rotas de acesso:
    documentadas retornaram HTTP 403 (AccessDenied para chamadas anônimas). O leitor abaixo tenta
    a leitura por janela (/vsicurl/) e registra a falha sem inventar dados.
 2) Google Earth Engine (assets abaixo) — exige conta GEE autenticada (`earthengine authenticate`)
-   e um projeto Cloud registrado (uso não comercial é gratuito).
+   e um projeto Cloud registrado (uso não comercial é gratuito). Desde 10/12/2026 funciona com o projeto
+   `benchmark-caatinga-cerrado` (registrado como não comercial, nível Comunidade, sem billing).
 """
 from __future__ import annotations
 
@@ -42,18 +43,48 @@ def read_window_gcs(product: str, year: int, bounds_wgs84):
         raise RuntimeError(f"MapBiomas GCS indisponível ({url}): {e}") from e
 
 
-def export_gee(product: str, year: int, region_wgs84, out_tif: str, scale: int = 30, month: int | None = None):
-    """Baixa um recorte pequeno via ee.Image.getDownloadURL (exige ee.Initialize com projeto)."""
+DEFAULT_PROJECT = "benchmark-caatinga-cerrado"  # projeto Cloud registrado no EE (uso não comercial, nível Comunidade, sem billing)
+
+
+def init_ee(project: str | None = None, timeout_s: float = 90.0):
+    """ee.Initialize com timeout (sem credencial ele TRAVA em vez de falhar)."""
+    import os
+    import threading
+
+    import ee
+    project = project or os.environ.get("EE_PROJECT") or DEFAULT_PROJECT
+    err: list = []
+    def _run():
+        try:
+            ee.Initialize(project=project)
+        except Exception as e:  # noqa: BLE001
+            err.append(e)
+    t = threading.Thread(target=_run, daemon=True); t.start(); t.join(timeout_s)
+    if t.is_alive():
+        raise TimeoutError(f"ee.Initialize(project={project!r}) não respondeu em {timeout_s}s (credencial ausente?)")
+    if err:
+        raise err[0]
+    return project
+
+
+def export_gee(product: str, year: int, region_wgs84, out_tif: str, scale: int = 30, month: int | None = None,
+               crs: str = "EPSG:4326", project: str | None = None, raw: bool = False):
+    """Baixa um recorte pequeno via ee.Image.getDownloadURL (exige credencial EE + projeto registrado).
+
+    product: "annual" (banda burned_area_<ano>, 1 = queimado) ou "monthly" (banda burned_monthly_<ano>, valor = mês 1..12).
+    month: se dado, devolve máscara (valor == mês). raw=True devolve o valor original (mês) sem binarizar.
+    """
     import ee
     import requests
-    ee.Initialize()  # falha explicitamente se não houver credencial
+    init_ee(project)
     img = ee.Image(GEE_ASSETS[product])
     band = f"burned_area_{year}" if product == "annual" else f"burned_monthly_{year}"
     img = img.select(band)
-    if month is not None:
+    if month is not None and not raw:
         img = img.eq(month)
+    img = img.unmask(0).toUint8()
     url = img.getDownloadURL({"region": ee.Geometry.Rectangle(list(region_wgs84)), "scale": scale,
-                              "format": "GEO_TIFF", "crs": "EPSG:4326"})
+                              "format": "GEO_TIFF", "crs": crs})
     r = requests.get(url, timeout=300); r.raise_for_status()
     with open(out_tif, "wb") as f:
         f.write(r.content)

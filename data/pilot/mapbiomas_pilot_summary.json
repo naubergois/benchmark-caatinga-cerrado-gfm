@@ -1,0 +1,104 @@
+{
+ "run": "2026-12-10 19:17:27 -0300",
+ "ee_project": "benchmark-caatinga-cerrado",
+ "asset_monthly": "projects/mapbiomas-public/assets/brazil/fire/collection5_1/mapbiomas_fire_collection51_monthly_burned_v1",
+ "asset_annual": "projects/mapbiomas-public/assets/brazil/fire/collection5_1/mapbiomas_fire_collection51_annual_burned_v1",
+ "nota": "produto avaliado, nunca verdade; janela mensal [mês pré, mês pós]",
+ "sites": {
+  "pilot_ma_2024": {
+   "state": "MA",
+   "biome": "Cerrado",
+   "date_pre": "2024-08-16",
+   "date_post": "2024-10-10",
+   "meses_janela": [
+    8,
+    10
+   ],
+   "raw_monthly": "data/raw/mapbiomas_fogo/pilot_ma_2024_monthly2024_30m.tif",
+   "raw_monthly_bytes": 3364,
+   "raw_annual": "data/raw/mapbiomas_fogo/pilot_ma_2024_annual2024_30m.tif",
+   "raw_annual_bytes": 2688,
+   "grade_s2_10m": [
+    1024,
+    1024
+   ],
+   "px10m_total": 1048576,
+   "px10m_queimado_janela": 287513,
+   "frac_queimado_janela": 0.27419376373291016,
+   "px10m_queimado_ano2024": 287513,
+   "hist_mes_px10m": {
+    "8": 375,
+    "9": 283763,
+    "10": 3375
+   },
+   "mcd64a1_px10m": 529514,
+   "iou_mapbiomas_mcd64a1": 0.47274696988268883,
+   "segundos": 6.1
+  },
+  "pilot_pi_2024": {
+   "state": "PI",
+   "biome": "Caatinga",
+   "date_pre": "2024-07-09",
+   "date_post": "2024-10-22",
+   "meses_janela": [
+    7,
+    10
+   ],
+   "raw_monthly": "data/raw/mapbiomas_fogo/pilot_pi_2024_monthly2024_30m.tif",
+   "raw_monthly_bytes": 7902,
+   "raw_annual": "data/raw/mapbiomas_fogo/pilot_pi_2024_annual2024_30m.tif",
+   "raw_annual_bytes": 1666,
+   "grade_s2_10m": [
+    1024,
+    1024
+   ],
+   "px10m_total": 1048576,
+   "px10m_queimado_janela": 423618,
+   "frac_queimado_janela": 0.4039936065673828,
+   "px10m_queimado_ano2024": 470499,
+   "hist_mes_px10m": {
+    "9": 31029,
+    "10": 392589,
+    "11": 46881
+   },
+   "mcd64a1_px10m": 477153,
+   "iou_mapbiomas_mcd64a1": 0.7394673675225889,
+   "segundos": 6.1
+  },
+  "pilot_ce_2024": {
+   "state": "CE",
+   "biome": "Caatinga",
+   "date_pre": "2024-07-31",
+   "date_post": "2024-10-09",
+   "meses_janela": [
+    7,
+    10
+   ],
+   "raw_monthly": "data/raw/mapbiomas_fogo/pilot_ce_2024_monthly2024_30m.tif",
+   "raw_monthly_bytes": 3136,
+   "raw_annual": "data/raw/mapbiomas_fogo/pilot_ce_2024_annual2024_30m.tif",
+   "raw_annual_bytes": 1757,
+   "grade_s2_10m": [
+    1024,
+    1024
+   ],
+   "px10m_total": 1048576,
+   "px10m_queimado_janela": 75816,
+   "frac_queimado_janela": 0.07230377197265625,
+   "px10m_queimado_ano2024": 93375,
+   "hist_mes_px10m": {
+    "1": 36,
+    "2": 2142,
+    "7": 63,
+    "8": 153,
+    "9": 216,
+    "10": 75384,
+    "11": 10998,
+    "12": 4383
+   },
+   "mcd64a1_px10m": 108788,
+   "iou_mapbiomas_mcd64a1": 0.3268740072020528,
+   "segundos": 5.4
+  }
+ }
+}
