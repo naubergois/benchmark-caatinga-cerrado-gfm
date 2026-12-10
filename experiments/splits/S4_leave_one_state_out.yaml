@@ -1,0 +1,7 @@
+# S4 — leave-one-state-out: 3 folds (MA, PI, CE).
+id: S4_loso
+type: leave_one_group_out
+group: state
+groups: [MA, PI, CE]
+years: [2019, 2020, 2021, 2022, 2023, 2024, 2025]
+eval_reference: ouro

@@ -1,0 +1,8 @@
+# Curva de eficiência de rótulo (H2): fração 1% do conjunto de TREINO (prata + revisados), por blocos.
+id: le_1pct
+label_fraction: 0.01
+sampling: {unit: block_10km, stratify_by: [state, biome, evidencia], seeds: [0, 1, 2]}
+models: [unet_baseline, prithvi_eo2_lora_decoder_only, prithvi_eo2_lora, prithvi_eo2_full_ft, alphaearth_light]
+splits: [S2_temporal, S3_inter_bioma]
+metric_primary: f1_burned_ouro
+h2_criterio: "LoRA com <=5% atinge >=90% do F1 do full fine-tuning a 100%"

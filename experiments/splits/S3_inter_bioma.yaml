@@ -1,0 +1,9 @@
+# S3 — inter-bioma (H1, H4): treina num bioma, testa no outro, nos dois sentidos.
+id: S3_inter_bioma
+type: cross_domain
+directions:
+  - {train: Cerrado, test: Caatinga}
+  - {train: Caatinga, test: Cerrado}
+years: [2019, 2020, 2021, 2022, 2023, 2024, 2025]
+calibration: {in_domain: 20pct_train_blocks, conformal_strata: [biome, size_class, evidencia]}
+eval_reference: ouro

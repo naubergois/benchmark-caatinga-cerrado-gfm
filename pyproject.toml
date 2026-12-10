@@ -1,0 +1,19 @@
+[project]
+name = "bccgfm"
+version = "0.1.0"
+description = "Benchmark Caatinga-Cerrado de área queimada para modelos de fundação geoespaciais (Fase 1)"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "torch>=2.4", "torchvision", "terratorch>=1.2", "peft>=0.13", "torchgeo>=0.7", "rasterio>=1.4", "mapie>=1.0",
+  "pystac-client", "planetary-computer", "odc-stac", "stackstac", "geopandas>=1.0", "earthengine-api",
+  "pyarrow", "pyyaml", "huggingface_hub", "shapely>=2", "pandas", "scipy", "requests",
+]
+[project.optional-dependencies]
+dev = ["pytest"]
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]

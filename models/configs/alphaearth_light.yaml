@@ -1,0 +1,14 @@
+# AlphaEarth Foundations (64-d, 10 m, ANUAL) + classificador leve. Teste de H3 (fraco em cicatrizes pequenas e recentes).
+name: alphaearth_light
+source: {primary: "GEE GOOGLE/SATELLITE_EMBEDDING/V1/ANNUAL", mirror: "Source Cooperative tge-labs/aef (CC-BY 4.0)"}
+features:
+  embeddings: [ano_t, ano_t_menos_1]   # delta de embedding entre anos; embeddings anuais não têm data intra-anual
+  dequantize: "sign(q) * (|q|/127.5)^2"
+  nodata: -128
+classifiers:
+  - {name: logistic, C: 1.0, class_weight: balanced}
+  - {name: lightgbm, num_leaves: 31, n_estimators: 400, learning_rate: 0.05}
+  - {name: mlp, hidden: [128, 64], dropout: 0.2, epochs: 30}
+unit: pixel_10m          # e agregação por plot 3x3 da amostra ouro
+labels: {train: prata, test: ouro}
+analises_h3: [classe_tamanho, dias_desde_fogo_ate_fim_do_ano, mes_do_fogo]

@@ -1,0 +1,11 @@
+# S1 — validação espacial em blocos: blocos de 50x50 km atribuídos a folds (5) por sorteio estratificado
+# por UF x bioma; buffer de 2 km entre blocos de treino e teste para reduzir autocorrelação.
+id: S1_espacial_blocos
+type: spatial_block_cv
+block_size_km: 50
+buffer_km: 2
+n_folds: 5
+stratify_by: [state, biome]
+years: [2019, 2020, 2021, 2022, 2023, 2024, 2025]
+eval_reference: ouro          # unidades ouro caem no fold do seu bloco
+seed: 20261210

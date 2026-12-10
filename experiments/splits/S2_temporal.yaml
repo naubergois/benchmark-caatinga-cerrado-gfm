@@ -1,0 +1,9 @@
+# S2 — temporal: treino/validação até 2022; teste em 2023-2025 (inclui o ano extremo de 2024).
+id: S2_temporal
+type: temporal
+train_years: [2019, 2020, 2021, 2022]
+val: {strategy: last_train_year_holdout, year: 2022, frac_blocks: 0.2}
+test_years: [2023, 2024, 2025]
+states: [MA, PI, CE]
+biomes: [Cerrado, Caatinga]
+eval_reference: ouro

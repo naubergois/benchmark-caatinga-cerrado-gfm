@@ -1,0 +1,10 @@
+# Configuração das métricas (implementação em src/bccgfm/eval)
+referencia: ouro                # única referência de avaliação
+size_classes_ha: ["<25", "25-250", "250-1000", ">1000"]
+pixel: [f1, iou, omissao, comissao]
+ic: {metodo: bootstrap, unidade: bloco_ou_incendio, n: 1000, alpha: 0.05}
+area: {estimador: olofsson_estratificado, pesos: "W_h = N_h/N", ic: 0.95}
+calibracao: {ece_bins: 15, por: [biome, state, size_class]}
+conformal: {alpha: [0.05, 0.10], variantes: [global, estratificado_bioma, estratificado_bioma_tamanho]}
+acordo: {tipo: intra_interprete, frac_reinterpretacao: 0.15, metricas: [concordancia, kappa_cohen]}
+produtos_avaliados: [mapbiomas_fogo_col5_1, mapbiomas_monitor_fogo, mcd64a1_c61, firecci51, firecci_s311, firms_viirs, firms_modis]

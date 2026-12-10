@@ -1,0 +1,28 @@
+# ambiente
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+# dados grandes (NUNCA versionar dados brutos)
+data/raw/
+data/interim/
+data/chips/
+data/reference/*/quadro_amostral.parquet
+data/reference/*/prerotulos.parquet
+data/reference/*/prata.parquet
+models/weights/
+*.tif
+*.tiff
+*.nc
+*.hdf
+*.zip
+*.pt
+*.ckpt
+*.safetensors
+lightning_logs/
+experiments/runs/
+logs/*.log
+# segredos
+.env
+*.key

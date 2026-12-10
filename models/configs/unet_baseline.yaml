@@ -1,0 +1,19 @@
+# Baseline: U-Net bitemporal treinada do zero (sem pré-treino). Mesmo pipeline de dados dos GFMs.
+name: unet_bitemporal_scratch
+framework: terratorch            # SemanticSegmentationTask com backbone smp
+model:
+  factory: SMPModelFactory
+  architecture: Unet
+  backbone: resnet34
+  backbone_pretrained: false     # do zero: ablação do pré-treino
+  in_channels: 20                # 10 bandas S2 (pré) + 10 bandas S2 (pós)
+  num_classes: 2
+input:
+  bands: [B02, B03, B04, B05, B06, B07, B08, B8A, B11, B12]
+  temporal: [pre, post]
+  chip_size: 256
+  reflectance: "(DN - 1000) / 10000"   # baseline L2A >= 04.00
+loss: {name: ce, ignore_index: -1, class_weights: [1.0, 3.0]}
+optim: {name: AdamW, lr: 1.0e-3, weight_decay: 1.0e-4}
+train: {max_epochs: 50, batch_size: 16, precision: 32, device: mps, early_stopping: {monitor: val/iou_burned, patience: 8}}
+labels: {train: prata, val: prata_auditada, test: ouro}   # avaliação SÓ no ouro

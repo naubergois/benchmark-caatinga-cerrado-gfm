@@ -1,0 +1,24 @@
+{
+ "chip": "pilot_pi_2024_r0c1",
+ "device": "mps",
+ "input": [
+  1,
+  6,
+  256,
+  256
+ ],
+ "output": [
+  1,
+  2,
+  256,
+  256
+ ],
+ "params_M": 324.2,
+ "missing_keys": 0,
+ "unexpected_keys": 0,
+ "t_load_s": 6.0,
+ "t_forward_s": 1.4,
+ "frac_p_gt_0.5": 0.29730224609375,
+ "dnbr_gt_0.27_frac_diag": 0.9154052734375,
+ "mps_available": true
+}

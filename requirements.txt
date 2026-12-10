@@ -1,0 +1,22 @@
+# Dependências diretas (versões exatas em requirements-lock.txt, gerado no M4 em 10/12/2026)
+torch
+torchvision
+terratorch
+peft
+torchgeo
+rasterio
+mapie
+pystac-client
+planetary-computer
+odc-stac
+stackstac
+geopandas
+earthengine-api
+pyarrow
+pyyaml
+huggingface_hub
+shapely
+pandas
+scipy
+requests
+pytest

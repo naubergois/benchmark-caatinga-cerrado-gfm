@@ -1,0 +1,175 @@
+{
+ "started": "2026-12-10 18:29:18 -0300",
+ "sites": {
+  "pilot_ma_2024": {
+   "state": "MA",
+   "biome": "Cerrado",
+   "epsg": 32723,
+   "bounds_utm": [
+    478320,
+    9182440,
+    488560,
+    9192680
+   ],
+   "s2_pre": {
+    "date": "2024-08-16",
+    "items": [
+     "S2A_MSIL2A_20240816T132231_R038_T23MMN_20240816T164947",
+     "S2A_MSIL2A_20240816T132231_R038_T23MMM_20240816T164947"
+    ],
+    "provider": "pc",
+    "shape": [
+     11,
+     1024,
+     1024
+    ]
+   },
+   "s2_post": {
+    "date": "2024-10-10",
+    "items": [
+     "S2B_MSIL2A_20241010T132229_R038_T23MMM_20241010T184317",
+     "S2B_MSIL2A_20241010T132229_R038_T23MMN_20241010T184317"
+    ],
+    "provider": "pc",
+    "shape": [
+     11,
+     1024,
+     1024
+    ]
+   },
+   "mcd64a1": {
+    "status": "ok",
+    "items": [
+     "MCD64A1.A2024275.h13v09.061.2024347123138",
+     "MCD64A1.A2024245.h13v09.061.2024317164244",
+     "MCD64A1.A2024214.h13v09.061.2024291141639"
+    ],
+    "burned_px_10m": 529514
+   },
+   "firms": {
+    "viirs_snpp": 188,
+    "modis": 31
+   },
+   "mapbiomas_gcs_erro": "MapBiomas GCS indisponível (https://storage.googleapis.com/mapbiomas-public/initiatives/brasil/collection_10/fire-col5/mapbiomas_fire_collection5_monthly_burned_v1/burned_monthly_2024.tif): HTTP response code: 403",
+   "mapbiomas_gee_erro": "~/.config/earthengine/credentials inexistente (rodar earthengine authenticate)",
+   "mapbiomas_fogo": "bloqueado: GCS 403 e GEE sem credencial",
+   "alphaearth": {
+    "status": "ok",
+    "valid_frac": 1.0
+   }
+  },
+  "pilot_pi_2024": {
+   "state": "PI",
+   "biome": "Caatinga",
+   "epsg": 32723,
+   "bounds_utm": [
+    665470,
+    9049430,
+    675710,
+    9059670
+   ],
+   "s2_pre": {
+    "date": "2024-07-09",
+    "items": [
+     "S2B_MSIL2A_20240709T131249_R138_T23LPL_20240709T163832"
+    ],
+    "provider": "pc",
+    "shape": [
+     11,
+     1024,
+     1024
+    ]
+   },
+   "s2_post": {
+    "date": "2024-10-22",
+    "items": [
+     "S2A_MSIL2A_20241022T131241_R138_T23LPL_20241022T163204"
+    ],
+    "provider": "pc",
+    "shape": [
+     11,
+     1024,
+     1024
+    ]
+   },
+   "mcd64a1": {
+    "status": "ok",
+    "items": [
+     "MCD64A1.A2024275.h13v09.061.2024347123138",
+     "MCD64A1.A2024245.h13v09.061.2024317164244",
+     "MCD64A1.A2024214.h13v09.061.2024291141639"
+    ],
+    "burned_px_10m": 477153
+   },
+   "firms": {
+    "viirs_snpp": 499,
+    "modis": 110
+   },
+   "mapbiomas_gcs_erro": "MapBiomas GCS indisponível (https://storage.googleapis.com/mapbiomas-public/initiatives/brasil/collection_10/fire-col5/mapbiomas_fire_collection5_monthly_burned_v1/burned_monthly_2024.tif): HTTP response code: 403",
+   "mapbiomas_gee_erro": "~/.config/earthengine/credentials inexistente (rodar earthengine authenticate)",
+   "mapbiomas_fogo": "bloqueado: GCS 403 e GEE sem credencial",
+   "alphaearth": {
+    "status": "ok",
+    "valid_frac": 1.0
+   }
+  },
+  "pilot_ce_2024": {
+   "state": "CE",
+   "biome": "Caatinga",
+   "epsg": 32724,
+   "bounds_utm": [
+    511470,
+    9281930,
+    521710,
+    9292170
+   ],
+   "s2_pre": {
+    "date": "2024-07-31",
+    "items": [
+     "S2A_MSIL2A_20240731T130251_R095_T24MWT_20240731T192652",
+     "S2A_MSIL2A_20240731T130251_R095_T24MWU_20240731T192652"
+    ],
+    "provider": "pc",
+    "shape": [
+     11,
+     1024,
+     1024
+    ]
+   },
+   "s2_post": {
+    "date": "2024-10-09",
+    "items": [
+     "S2A_MSIL2A_20241009T130241_R095_T24MWT_20241009T175142",
+     "S2A_MSIL2A_20241009T130241_R095_T24MWU_20241009T175142"
+    ],
+    "provider": "pc",
+    "shape": [
+     11,
+     1024,
+     1024
+    ]
+   },
+   "mcd64a1": {
+    "status": "ok",
+    "items": [
+     "MCD64A1.A2024275.h14v09.061.2024347123725",
+     "MCD64A1.A2024245.h14v09.061.2024317164352",
+     "MCD64A1.A2024214.h14v09.061.2024291143343"
+    ],
+    "burned_px_10m": 108788
+   },
+   "firms": {
+    "viirs_snpp": 27,
+    "modis": 20
+   },
+   "mapbiomas_gcs_erro": "MapBiomas GCS indisponível (https://storage.googleapis.com/mapbiomas-public/initiatives/brasil/collection_10/fire-col5/mapbiomas_fire_collection5_monthly_burned_v1/burned_monthly_2024.tif): HTTP response code: 403",
+   "mapbiomas_gee_erro": "~/.config/earthengine/credentials inexistente (rodar earthengine authenticate)",
+   "mapbiomas_fogo": "bloqueado: GCS 403 e GEE sem credencial",
+   "alphaearth": {
+    "status": "ok",
+    "valid_frac": 1.0
+   }
+  }
+ },
+ "finished": "2026-12-10 18:38:28 -0300"
+}
