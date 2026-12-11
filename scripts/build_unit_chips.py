@@ -30,6 +30,7 @@ from bccgfm.paths import CHIPS, DATA, INTERIM  # noqa: E402
 
 ap = argparse.ArgumentParser(); ap.add_argument("--silver-cap", type=int, default=1400)
 ap.add_argument("--workers", type=int, default=8); ap.add_argument("--only-gold", action="store_true")
+ap.add_argument("--only-silver", action="store_true")
 ap.add_argument("--no-aef", action="store_true"); ap.add_argument("--seed", type=int, default=20261212)
 ap.add_argument("--limit", type=int, default=None)
 a = ap.parse_args()
@@ -63,6 +64,8 @@ else:
     sel = sel[["unit_id", "stratum", "year", "lon", "lat"]]
     sel.to_csv(sel_f, index=False)
 units = gold[["unit_id", "year", "lon", "lat"]].assign(papel="ouro")
+if a.only_silver:
+    units = units.iloc[0:0]
 if not a.only_gold:
     units = pd.concat([units, sel[["unit_id", "year", "lon", "lat"]].assign(papel="prata_chip")], ignore_index=True)
 

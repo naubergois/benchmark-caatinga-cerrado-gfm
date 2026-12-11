@@ -1,0 +1,58 @@
+{
+ "referencia": "PRATA de alto consenso (provisória); NÃO é a amostra ouro",
+ "seed": 20261213,
+ "unidades_com_chip_consenso": 900,
+ "queimadas": 175,
+ "dnbr_ee_020_vs_prata_todo_consenso (circular)": {
+  "f1": 1.0,
+  "iou": 1.0,
+  "precisao": 1.0,
+  "recall": 1.0,
+  "acc_bal": 1.0,
+  "kappa": 1.0,
+  "oa": 1.0,
+  "tp": 183,
+  "fp": 0,
+  "fn": 0,
+  "tn": 6636
+ },
+ "unet_tempo_treino_s": 1606.835520029068,
+ "aef_logreg_tempo_treino_s": 0.5074014663696289,
+ "unet_params_M": 24.489681,
+ "tempo_total_s": 1624.1013026237488,
+ "config": {
+  "unet": {
+   "arquitetura": "smp.Unet resnet34, encoder_weights=None",
+   "in_channels": 20,
+   "recorte": 64,
+   "epocas": 25,
+   "batch": 32,
+   "otimizador": "AdamW lr=1e-3 wd=1e-4",
+   "perda": "BCE no logit medio do plot 3x3, pos_weight=neg/pos",
+   "aug": "flips + rot90",
+   "limiar": 0.5
+  },
+  "aef_logreg": {
+   "features": "AlphaEarth 64-d dequantizado, media 3x3",
+   "modelo": "LogisticRegression(class_weight=balanced, C=1, max_iter=2000)",
+   "limiar": 0.5
+  },
+  "dnbr_fixo_027": {
+   "limiar": 0.27
+  },
+  "dnbr_limiar_tr": {
+   "grade": "0.05..0.59 passo 0.01, max F1 no treino"
+  },
+  "bootstrap": {
+   "tipo": "por bloco de 50 km",
+   "replicas": 1000,
+   "seed": 20261213
+  }
+ },
+ "avisos": [
+  "Referencia = PRATA de alto consenso, NAO a amostra ouro (aguarda interpretacao do Nauber).",
+  "dNBR fixo/limiar sao circulares contra a prata: o dNBR e um dos votos do consenso.",
+  "Desbalanceamento forte: poucas queimadas; testes com <10 positivos marcados em aviso_poucos_positivos.",
+  "Unidades sem AlphaEarth valido recebem predicao 0 no aef_logreg."
+ ]
+}

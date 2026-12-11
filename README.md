@@ -36,3 +36,34 @@ python scripts/prelabel_units.py --gfm prithvi_eo2_burnscars
 python scripts/build_review_queue.py
 pytest -q
 ```
+
+## Resultados — Fase 3 (baselines, provisório)
+
+Baselines do protocolo (limiar dNBR fixo 0,27 e ajustado no treino, AlphaEarth 64-d + regressão logística, U-Net
+ResNet34 do zero) nos splits S1–S4, em 900 unidades prata com chip. Detalhes, ICs e tabela por fold:
+[`eval/fase3_baselines/`](eval/fase3_baselines/README.md).
+
+**Avisos (leia antes de citar qualquer número):**
+1. **Referência = rótulos PRATA de alto consenso, NÃO a amostra ouro.** A avaliação contra o ouro (600 unidades, PROTOCOLO §4–§5) aguarda a interpretação cega do Nauber. Estes números são provisórios e servem para validar o pipeline, não como resultado do benchmark.
+2. **As baselines dNBR são circulares contra a prata:** o dNBR é um dos votos do consenso (o dNBR do EE ≥ 0,20 reproduz 100% dos rótulos de consenso — ver `resumo.json`). O bom desempenho do dNBR aqui é inflado por construção.
+3. **Desbalanceamento e poucos positivos:** subconjunto de 900 unidades com chip (175 queimadas, ~19%, sobreamostradas em relação aos 2,7% do consenso). O teste **S4 fora_CE tem só 3 queimadas em 118** — F1/IoU nele são essencialmente não informativos (IC 0–1). S3 Cerrado→Caatinga tem 35 positivos.
+4. U-Net com 1 semente, sem pesos pré-treinados; AlphaEarth com regressão logística balanceada (classificador leve). Nenhum modelo de fundação foi ajustado (fine-tuning é Fase 4).
+
+| split | baseline | F1 | IoU | Precisão | Recall | Acc. bal. | Kappa |
+|---|---|---|---|---|---|---|---|
+| S1 | aef_logreg | 0.931 | 0.871 | 0.920 | 0.946 | 0.963 | 0.914 |
+| S1 | dnbr_fixo_027 | 0.888 | 0.801 | 0.859 | 0.923 | 0.944 | 0.861 |
+| S1 | dnbr_limiar_tr | 0.897 | 0.817 | 0.854 | 0.951 | 0.956 | 0.873 |
+| S1 | unet_scratch | 0.864 | 0.762 | 0.838 | 0.908 | 0.929 | 0.828 |
+| S2 | aef_logreg | 0.906 | 0.828 | 0.882 | 0.932 | 0.947 | 0.877 |
+| S2 | dnbr_fixo_027 | 0.939 | 0.884 | 0.923 | 0.955 | 0.965 | 0.920 |
+| S2 | dnbr_limiar_tr | 0.944 | 0.895 | 0.924 | 0.966 | 0.971 | 0.927 |
+| S2 | unet_scratch | 0.881 | 0.788 | 0.876 | 0.886 | 0.924 | 0.845 |
+| S3 | aef_logreg | 0.803 | 0.671 | 0.742 | 0.879 | 0.906 | 0.751 |
+| S3 | dnbr_fixo_027 | 0.847 | 0.744 | 0.794 | 0.921 | 0.942 | 0.820 |
+| S3 | dnbr_limiar_tr | 0.861 | 0.765 | 0.786 | 0.968 | 0.963 | 0.836 |
+| S3 | unet_scratch | 0.860 | 0.756 | 0.909 | 0.818 | 0.900 | 0.828 |
+| S4 | aef_logreg | 0.690 | 0.582 | 0.636 | 0.762 | 0.853 | 0.656 |
+| S4 | dnbr_fixo_027 | 0.751 | 0.651 | 0.692 | 0.950 | 0.954 | 0.727 |
+| S4 | dnbr_limiar_tr | 0.759 | 0.663 | 0.679 | 0.979 | 0.966 | 0.735 |
+| S4 | unet_scratch | 0.810 | 0.692 | 0.781 | 0.844 | 0.904 | 0.784 |

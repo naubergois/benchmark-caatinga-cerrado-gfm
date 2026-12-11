@@ -1,9 +1,10 @@
 modelo,regime,params_total_M,params_treinaveis_M,hardware,tempo_treino_h,tempo_inferencia_s_por_chip,memoria_pico_GB,energia_kWh,custo_nuvem_USD
-unet_resnet34,scratch,,,M4 MPS,,,,,0
-prithvi_eo2_300m,zero_shot_burnscars,,0,M4 MPS,0,,,,0
+unet_resnet34,scratch,24.49,24.49,M4 MPS,0.446,,,,0
+prithvi_eo2_300m,zero_shot_burnscars,,0.0,M4 MPS,0.0,,,,0
 prithvi_eo2_300m,decoder_only,,,M4 MPS,,,,,0
 prithvi_eo2_300m,lora_r16,,,M4 MPS,,,,,0
 prithvi_eo2_300m,full_ft,,,M4 MPS,,,,,0
 terramind_1_0_base,lora_r16,,,M4 MPS,,,,,0
 clay_v1_5,lora_r16,,,M4 MPS,,,,,0
-alphaearth_64d,logistic/lightgbm,,,M4 CPU,,,,,0
+alphaearth_64d,logistic,6.5e-05,6.5e-05,M4 CPU,0.000142,,,,0
+dnbr_limiar,limiar fixo 0.27 / ajustado no treino,0.0,0.0,M4 CPU,0.0,,,,0
