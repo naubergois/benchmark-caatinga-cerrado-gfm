@@ -1,0 +1,23 @@
+{
+ "terratorch_prithvi_eo_v2_300": {
+  "ok": true,
+  "params_M": 303.9,
+  "kw": "{'bands': ['BLUE', 'GREEN', 'RED', 'NIR_NARROW', 'SWIR_1', 'SWIR_2'], 'num_frames': 2}",
+  "shapes": "[(1, 33, 1024)]",
+  "n_out": 24,
+  "s": 74.2
+ },
+ "terratorch_terramind_v1_base": {
+  "ok": true,
+  "params_M": 86.9,
+  "kw": "{'modalities': ['S2L2A'], 'bands': {'S2L2A': ['BLUE', 'GREEN', 'RED', 'RED_EDGE_1', 'RED_EDGE_2', 'RED_EDGE_3', 'NIR_BROAD', 'NIR_NARROW', 'SWIR_1', 'SWIR_2']}}",
+  "shapes": "[(1, 16, 768)]",
+  "n_out": 12,
+  "s": 62.3
+ },
+ "timm_clay_v1_base": {
+  "ok": false,
+  "kw": "{}",
+  "erro": "RuntimeError: Given groups=1, weight of size [768, 6, 8, 8], expected input[1, 10, 64, 64] to have 6 channels, but got 10 channels instead"
+ }
+}

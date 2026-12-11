@@ -1,0 +1,70 @@
+{
+ "referencia": "PRATA de alto consenso (PROVISÓRIA); NÃO é a amostra ouro — ouro só após a interpretação do Nauber",
+ "n_runs": 250,
+ "modelos": [
+  "aef_logreg",
+  "clay_lora",
+  "prithvi_lora",
+  "terramind_lora",
+  "unet_scratch"
+ ],
+ "splits": [
+  "S1",
+  "S4",
+  "S3"
+ ],
+ "orcamentos": [
+  "25",
+  "50",
+  "100",
+  "200",
+  "all"
+ ],
+ "seed_treino": 20261213,
+ "seed_subamostra": 20261214,
+ "erros_carga_gfm": {},
+ "tempo_treino_s_por_modelo": {
+  "aef_logreg": 0.7,
+  "clay_lora": 2590.8,
+  "prithvi_lora": 1708.5,
+  "terramind_lora": 571.5,
+  "unet_scratch": 673.3
+ },
+ "hardware": "Mac mini M4 (MPS; logreg em CPU), 16 GB; custo de nuvem 0",
+ "args": {
+  "models": "aef_logreg,terramind_lora,clay_lora,unet_scratch,prithvi_lora",
+  "splits": "S1,S4",
+  "s1_folds": "0,1,2,3,4",
+  "budgets": "25,50,100,200,all",
+  "bs": 16,
+  "rank": 8,
+  "emin": 10,
+  "emax": 40,
+  "min_steps": 120,
+  "unet_emax": 100,
+  "lr_lora": 0.0005,
+  "lr_head": 0.001,
+  "threads": 2,
+  "dry": false
+ },
+ "config_gfm": {
+  "backbone": "congelado",
+  "peft": "LoRA r=8 alpha=16 dropout=0.05 em attn.qkv/attn.proj (peft.inject_adapter_in_model)",
+  "cabeca": "LayerNorm+Linear sobre [centro_pós, centro_pós−centro_pré, média_pós−média_pré] da última camada",
+  "prithvi": "terratorch_prithvi_eo_v2_300 (Prithvi-EO-2.0-300M), 6 bandas HLS, num_frames=2, norm. oficial BurnScars",
+  "terramind": "terratorch_terramind_v1_base (TerraMind-1.0-base), S2L2A 10 bandas, siamês pré/pós, z-score do treino",
+  "clay": "timm_clay_v1_base (made-with-clay/Clay-legacy v1 base; v1.5 não disponível no terratorch 1.2.16), 10 bandas, siamês, z-score do treino",
+  "otimizacao": "AdamW (LoRA 5e-4, cabeça 1e-3), cosseno, BCE pos_weight=neg/pos, flips+rot90, limiar 0.5"
+ },
+ "avisos": [
+  "Avaliação contra PRATA de alto consenso, NÃO contra o ouro (provisório).",
+  "O rótulo prata depende de votos espectrais (incl. dNBR); modelos que aprendem dNBR são favorecidos.",
+  "S4 fora_CE tem só 3 positivos em 118 no teste: F1 quase não informativo; ver também a média S4 sem fora_CE.",
+  "Desbalanceamento: 175/900 queimadas no subconjunto com chip (sobreamostradas vs ~2,7% no consenso).",
+  "1 semente por execução; variância entre sementes não estimada.",
+  "No orçamento 'todos', AlphaEarth logreg e U-Net reproduzem exatamente os F1 da Fase 3 (mesma configuração e seed).",
+  "Clay é a v1 base (Clay-legacy); a v1.5 não está disponível no terratorch 1.2.16.",
+  "Épocas: 10–40 conforme o orçamento (mín. 120 passos); sem busca de hiperparâmetros; limiar fixo 0,5.",
+  "S3 incluído (Cerrado→Caatinga tem só 35 positivos no teste)."
+ ]
+}

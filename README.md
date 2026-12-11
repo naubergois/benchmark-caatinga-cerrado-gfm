@@ -67,3 +67,25 @@ ResNet34 do zero) nos splits S1–S4, em 900 unidades prata com chip. Detalhes, 
 | S4 | dnbr_fixo_027 | 0.751 | 0.651 | 0.692 | 0.950 | 0.954 | 0.727 |
 | S4 | dnbr_limiar_tr | 0.759 | 0.663 | 0.679 | 0.979 | 0.966 | 0.735 |
 | S4 | unet_scratch | 0.810 | 0.692 | 0.781 | 0.844 | 0.904 | 0.784 |
+
+## Resultados — Fase 4 (eficiência de rótulo, provisório)
+
+LoRA r=8 (backbone congelado; 0,45 M parâmetros treináveis no TerraMind e no Clay, 1,19 M no Prithvi) em Prithvi-EO-2.0-300M, TerraMind-1.0-base e Clay v1 base
+(terratorch; os três carregaram), comparados com AlphaEarth logreg e U-Net do zero, com 25/50/100/200/todos os rótulos
+de treino nos splits S1, S4 e S3 (250 execuções, Mac mini M4 MPS, ~1,5 h de treino, custo de nuvem 0).
+**Avaliação contra a prata de alto consenso (provisória), NÃO contra o ouro.**
+
+F1 médio (todos os rótulos → 25 rótulos):
+
+| split | Prithvi LoRA | TerraMind LoRA | Clay LoRA | AlphaEarth logreg | U-Net |
+|---|---|---|---|---|---|
+| S1 | 0,947 → 0,828 | 0,949 → 0,846 | 0,948 → 0,907 | 0,931 → 0,777 | 0,864 → 0,681 |
+| S4 | 0,903 → 0,800 | 0,885 → 0,681 | 0,895 → 0,726 | 0,690 → 0,560 | 0,810 → 0,516 |
+| S3 | 0,896 → 0,545 | 0,854 → 0,613 | 0,920 → 0,702 | 0,803 → 0,676 | 0,860 → 0,641 |
+
+Com todos os rótulos, Prithvi e Clay superam as baselines treinadas da Fase 3 (AlphaEarth logreg e U-Net) nos três splits;
+o TerraMind também, exceto em S3 (0,854 contra 0,860 da U-Net). Com 100–200 rótulos, Prithvi e Clay já igualam ou superam
+a U-Net treinada com todos os rótulos em S1 e S4. O maior ganho está em S4 (generalização entre estados): 0,90 contra 0,69
+do AlphaEarth logreg. Ressalvas: S4 fora_CE tem só 3 positivos no teste;
+uma seed; dNBR não entra nesta fase. Detalhes, ICs e curvas: [`eval/fase4_eficiencia_rotulos/`](eval/fase4_eficiencia_rotulos/README.md).
+

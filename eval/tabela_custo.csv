@@ -8,3 +8,8 @@ terramind_1_0_base,lora_r16,,,M4 MPS,,,,,0
 clay_v1_5,lora_r16,,,M4 MPS,,,,,0
 alphaearth_64d,logistic,6.5e-05,6.5e-05,M4 CPU,0.000142,,,,0
 dnbr_limiar,limiar fixo 0.27 / ajustado no treino,0.0,0.0,M4 CPU,0.0,,,,0
+prithvi_eo2_300m,lora_r8_fase4,305.08,1.19,M4 MPS,0.475,,,,0
+terramind_1_0_base,lora_r8_fase4,87.37,0.45,M4 MPS,0.159,,,,0
+clay_v1_base,lora_r8_fase4,92.55,0.45,M4 MPS,0.72,,,,0
+unet_resnet34,scratch_fase4_curvas,24.49,24.49,M4 MPS,0.187,,,,0
+alphaearth_64d,logistic_fase4_curvas,6.5e-05,6.5e-05,M4 CPU,0.000194,,,,0
