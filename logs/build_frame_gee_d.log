@@ -1,0 +1,672 @@
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+511 jobs
+[1/511] skip 2019_t-044p80-11p20.json 0s
+[2/511] skip 2019_t-046p80-11p20.json 0s
+[3/511] skip 2019_t-045p80-11p20.json 0s
+[4/511] skip 2019_t-045p80-10p20.json 0s
+[5/511] skip 2019_t-043p80-11p20.json 0s
+[6/511] skip 2019_t-046p80-10p20.json 0s
+[7/511] skip 2019_t-047p80-10p20.json 0s
+[8/511] skip 2019_t-044p80-10p20.json 0s
+[9/511] skip 2019_t-043p80-10p20.json 0s
+[10/511] skip 2019_t-042p80-10p20.json 0s
+[11/511] skip 2019_t-047p80-09p20.json 0s
+[12/511] skip 2019_t-046p80-09p20.json 0s
+[13/511] skip 2019_t-045p80-09p20.json 0s
+[14/511] skip 2019_t-044p80-09p20.json 0s
+[15/511] skip 2019_t-043p80-09p20.json 0s
+[16/511] skip 2019_t-042p80-09p20.json 0s
+[17/511] skip 2019_t-041p80-09p20.json 0s
+[18/511] skip 2019_t-040p80-09p20.json 0s
+[19/511] skip 2019_t-047p80-08p20.json 0s
+[20/511] skip 2019_t-046p80-08p20.json 0s
+[21/511] skip 2019_t-045p80-08p20.json 0s
+[22/511] skip 2019_t-044p80-08p20.json 0s
+[23/511] skip 2019_t-043p80-08p20.json 0s
+[24/511] skip 2019_t-042p80-08p20.json 0s
+[25/511] skip 2019_t-041p80-08p20.json 0s
+[26/511] skip 2019_t-040p80-08p20.json 0s
+[27/511] skip 2019_t-039p80-08p20.json 0s
+[28/511] skip 2019_t-038p80-08p20.json 0s
+[29/511] skip 2019_t-047p80-07p20.json 0s
+[30/511] skip 2019_t-046p80-07p20.json 0s
+[31/511] skip 2019_t-045p80-07p20.json 0s
+[32/511] skip 2019_t-044p80-07p20.json 0s
+[33/511] skip 2019_t-043p80-07p20.json 0s
+[34/511] skip 2019_t-042p80-07p20.json 0s
+[35/511] skip 2019_t-041p80-07p20.json 0s
+[36/511] skip 2019_t-040p80-07p20.json 0s
+[37/511] skip 2019_t-039p80-07p20.json 0s
+[38/511] skip 2019_t-038p80-07p20.json 0s
+[39/511] skip 2019_t-048p80-06p20.json 0s
+[40/511] skip 2019_t-047p80-06p20.json 0s
+[41/511] skip 2019_t-045p80-06p20.json 0s
+[42/511] skip 2019_t-044p80-06p20.json 0s
+[43/511] skip 2019_t-043p80-06p20.json 0s
+[44/511] skip 2019_t-041p80-06p20.json 0s
+[45/511] skip 2019_t-040p80-06p20.json 0s
+[46/511] skip 2019_t-039p80-06p20.json 0s
+[47/511] skip 2019_t-037p80-06p20.json 0s
+[48/511] skip 2019_t-046p80-05p20.json 0s
+[49/511] skip 2019_t-045p80-05p20.json 0s
+[50/511] skip 2019_t-044p80-05p20.json 0s
+[51/511] skip 2019_t-043p80-05p20.json 0s
+[52/511] skip 2019_t-042p80-05p20.json 0s
+[53/511] skip 2019_t-046p80-06p20.json 0s
+[54/511] skip 2019_t-040p80-05p20.json 0s
+[55/511] skip 2019_t-039p80-05p20.json 0s
+[56/511] skip 2019_t-042p80-06p20.json 0s
+[57/511] skip 2019_t-041p80-05p20.json 0s
+[58/511] skip 2019_t-038p80-06p20.json 0s
+[59/511] skip 2019_t-043p80-04p20.json 0s
+[60/511] skip 2019_t-042p80-04p20.json 0s
+[61/511] skip 2019_t-041p80-04p20.json 0s
+[62/511] skip 2019_t-040p80-04p20.json 0s
+[63/511] skip 2019_t-039p80-04p20.json 0s
+[64/511] skip 2019_t-038p80-04p20.json 0s
+[65/511] skip 2019_t-044p80-04p20.json 0s
+[66/511] skip 2019_t-037p80-05p20.json 0s
+[67/511] skip 2019_t-043p80-03p20.json 0s
+[68/511] skip 2019_t-042p80-03p20.json 0s
+[69/511] skip 2019_t-040p80-03p20.json 0s
+[70/511] skip 2019_t-041p80-03p20.json 0s
+[71/511] skip 2020_t-046p80-11p20.json 0s
+[72/511] skip 2020_t-045p80-11p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[73/511] ok 2019_t-044p80-03p20.json codes=16 pts=3750 38s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[74/511] ok 2019_t-039p80-03p20.json codes=16 pts=3010 59s
+[75/511] skip 2020_t-047p80-10p20.json 0s
+[76/511] skip 2020_t-046p80-10p20.json 0s
+[77/511] skip 2020_t-045p80-10p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[78/511] ok 2019_t-038p80-05p20.json codes=16 pts=2850 84s
+[79/511] skip 2020_t-043p80-10p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[80/511] ok 2020_t-043p80-11p20.json codes=2 pts=24 79s
+[81/511] skip 2020_t-047p80-09p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[82/511] ok 2020_t-044p80-11p20.json codes=27 pts=4702 137s
+[83/511] skip 2020_t-045p80-09p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[84/511] ok 2020_t-042p80-10p20.json codes=14 pts=2530 86s
+[85/511] skip 2020_t-043p80-09p20.json 0s
+[86/511] skip 2020_t-042p80-09p20.json 0s
+[87/511] skip 2020_t-041p80-09p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[88/511] ok 2020_t-044p80-10p20.json codes=30 pts=6586 115s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[89/511] ok 2020_t-044p80-09p20.json codes=29 pts=6365 46s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[90/511] ok 2020_t-046p80-08p20.json codes=16 pts=3750 49s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[91/511] ok 2020_t-046p80-09p20.json codes=31 pts=6340 119s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[92/511] ok 2020_t-047p80-08p20.json codes=16 pts=3750 97s
+[93/511] skip 2020_t-043p80-08p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[94/511] ok 2020_t-045p80-08p20.json codes=31 pts=6453 42s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[95/511] ok 2020_t-040p80-09p20.json codes=11 pts=1982 114s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[96/511] ok 2020_t-042p80-08p20.json codes=28 pts=5050 42s
+[97/511] skip 2020_t-039p80-08p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[98/511] ok 2020_t-044p80-08p20.json codes=46 pts=6860 104s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[99/511] ok 2020_t-040p80-08p20.json codes=24 pts=5021 110s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[100/511] ok 2020_t-041p80-08p20.json codes=16 pts=3015 125s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[101/511] ok 2020_t-047p80-07p20.json codes=16 pts=3750 85s
+[102/511] skip 2020_t-044p80-07p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[103/511] ok 2020_t-038p80-08p20.json codes=11 pts=1597 115s
+[104/511] skip 2020_t-042p80-07p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[105/511] ok 2020_t-046p80-07p20.json codes=16 pts=3750 73s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[106/511] ok 2020_t-041p80-07p20.json codes=38 pts=6277 43s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[107/511] ok 2020_t-045p80-07p20.json codes=16 pts=3750 75s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[108/511] ok 2020_t-043p80-07p20.json codes=46 pts=9752 71s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[109/511] ok 2020_t-040p80-07p20.json codes=24 pts=5118 59s
+[110/511] skip 2020_t-047p80-06p20.json 0s
+[111/511] skip 2020_t-046p80-06p20.json 0s
+[112/511] skip 2020_t-045p80-06p20.json 0s
+[113/511] skip 2020_t-044p80-06p20.json 0s
+[114/511] skip 2020_t-043p80-06p20.json 0s
+[115/511] skip 2020_t-042p80-06p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[116/511] ok 2020_t-039p80-07p20.json codes=14 pts=2517 80s
+[117/511] skip 2020_t-040p80-06p20.json 0s
+[118/511] skip 2020_t-039p80-06p20.json 0s
+[119/511] skip 2020_t-038p80-06p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[120/511] ok 2020_t-041p80-06p20.json codes=38 pts=8451 50s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[121/511] ok 2020_t-038p80-07p20.json codes=13 pts=2524 117s
+[122/511] skip 2020_t-045p80-05p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[123/511] ok 2020_t-048p80-06p20.json codes=15 pts=2300 115s
+[124/511] skip 2020_t-043p80-05p20.json 0s
+[125/511] ok 2020_t-037p80-06p20.json codes=3 pts=252 60s
+[126/511] skip 2020_t-041p80-05p20.json 0s
+[127/511] skip 2020_t-040p80-05p20.json 0s
+[128/511] skip 2020_t-039p80-05p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[129/511] ok 2020_t-046p80-05p20.json codes=6 pts=76 50s
+[130/511] skip 2020_t-037p80-05p20.json 0s
+[131/511] skip 2020_t-044p80-04p20.json 0s
+[132/511] skip 2020_t-043p80-04p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[133/511] ok 2020_t-038p80-05p20.json codes=16 pts=2957 59s
+[134/511] ok 2020_t-044p80-05p20.json codes=16 pts=2845 80s
+[135/511] skip 2020_t-040p80-04p20.json 0s
+[136/511] ok 2020_t-042p80-05p20.json codes=16 pts=3750 61s
+[137/511] skip 2020_t-038p80-04p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[138/511] ok 2020_t-039p80-04p20.json codes=16 pts=3278 45s
+[139/511] skip 2020_t-043p80-03p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[140/511] ok 2020_t-044p80-03p20.json codes=16 pts=3750 57s
+[141/511] skip 2020_t-041p80-03p20.json 0s
+[142/511] skip 2020_t-040p80-03p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[143/511] ok 2020_t-041p80-04p20.json codes=39 pts=7771 75s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[144/511] ok 2020_t-042p80-03p20.json codes=42 pts=8276 65s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[145/511] ok 2020_t-039p80-03p20.json codes=16 pts=3134 67s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[146/511] ok 2021_t-046p80-11p20.json codes=25 pts=3684 57s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[147/511] ok 2021_t-045p80-11p20.json codes=26 pts=4775 48s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[148/511] FALHA 2020_t-042p80-04p20.json 429 Client Error: Too Many Requests for url: https://earthengine.googleapis.com/v1/projects/benchmark-caatinga-cerrado/tables/83ab0fde26c184e112dd28fcaa1cb654-0838b1240155dc158370f573281c8e87:getFeatures 212s
+[149/511] skip 2021_t-046p80-10p20.json 0s
+[150/511] skip 2021_t-045p80-10p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[151/511] ok 2021_t-043p80-11p20.json codes=2 pts=24 51s
+[152/511] skip 2021_t-043p80-10p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[153/511] ok 2021_t-044p80-11p20.json codes=26 pts=4950 93s
+[154/511] skip 2021_t-047p80-09p20.json 0s
+[155/511] skip 2021_t-046p80-09p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[156/511] ok 2021_t-047p80-10p20.json codes=12 pts=1648 76s
+[157/511] skip 2021_t-044p80-09p20.json 0s
+[158/511] skip 2021_t-043p80-09p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[159/511] ok 2021_t-045p80-09p20.json codes=29 pts=5873 45s
+[160/511] ok 2021_t-044p80-10p20.json codes=30 pts=6764 98s
+[161/511] skip 2021_t-040p80-09p20.json 0s
+[162/511] skip 2021_t-047p80-08p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[163/511] ok 2021_t-042p80-10p20.json codes=11 pts=1516 88s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[164/511] ok 2021_t-042p80-09p20.json codes=14 pts=2824 65s
+[165/511] skip 2021_t-044p80-08p20.json 0s
+[166/511] skip 2021_t-043p80-08p20.json 0s
+[167/511] skip 2021_t-042p80-08p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[168/511] ok 2021_t-046p80-08p20.json codes=16 pts=3750 71s
+[169/511] skip 2021_t-040p80-08p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[170/511] ok 2021_t-045p80-08p20.json codes=31 pts=6330 109s
+[171/511] skip 2021_t-038p80-08p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[172/511] ok 2021_t-041p80-08p20.json codes=16 pts=3005 101s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[173/511] ok 2021_t-039p80-08p20.json codes=12 pts=2501 81s
+[174/511] skip 2021_t-045p80-07p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[175/511] ok 2021_t-047p80-07p20.json codes=16 pts=3750 56s
+[176/511] skip 2021_t-043p80-07p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[177/511] ok 2021_t-044p80-07p20.json codes=31 pts=6260 40s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[178/511] FALHA 2021_t-041p80-09p20.json 429 Client Error: Too Many Requests for url: https://earthengine.googleapis.com/v1/projects/benchmark-caatinga-cerrado/tables/2efd87172d0a6a0629b53954c3b092e5-984c0042bd146bd68ee725d60feb003f:getFeatures 221s
+[179/511] skip 2021_t-040p80-07p20.json 0s
+[180/511] ok 2021_t-046p80-07p20.json codes=16 pts=3750 98s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[181/511] ok 2021_t-042p80-07p20.json codes=31 pts=6937 68s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[182/511] ok 2021_t-038p80-07p20.json codes=13 pts=2524 52s
+[183/511] skip 2021_t-047p80-06p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[184/511] ok 2021_t-039p80-07p20.json codes=13 pts=2517 107s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[185/511] ok 2021_t-041p80-07p20.json codes=39 pts=6576 139s
+[186/511] skip 2021_t-044p80-06p20.json 0s
+[187/511] skip 2021_t-043p80-06p20.json 0s
+[188/511] skip 2021_t-042p80-06p20.json 0s
+[189/511] skip 2021_t-041p80-06p20.json 0s
+[190/511] skip 2021_t-040p80-06p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[191/511] ok 2021_t-048p80-06p20.json codes=12 pts=1424 108s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[192/511] ok 2021_t-046p80-06p20.json codes=16 pts=3427 73s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[193/511] ok 2021_t-045p80-06p20.json codes=16 pts=3750 51s
+[194/511] skip 2021_t-046p80-05p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[195/511] ok 2021_t-037p80-06p20.json codes=5 pts=509 76s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[196/511] ok 2021_t-045p80-05p20.json codes=13 pts=2518 89s
+[197/511] skip 2021_t-043p80-05p20.json 0s
+[198/511] skip 2021_t-042p80-05p20.json 0s
+[199/511] skip 2021_t-041p80-05p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[200/511] ok 2021_t-038p80-06p20.json codes=15 pts=2788 160s
+[201/511] skip 2021_t-039p80-05p20.json 0s
+[202/511] ok 2021_t-044p80-05p20.json codes=16 pts=2807 77s
+[203/511] skip 2021_t-037p80-05p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[204/511] ok 2021_t-040p80-05p20.json codes=16 pts=2752 47s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[205/511] ok 2021_t-044p80-04p20.json codes=16 pts=3750 44s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[206/511] ok 2021_t-043p80-04p20.json codes=31 pts=6541 66s
+[207/511] skip 2021_t-041p80-04p20.json 0s
+[208/511] skip 2021_t-040p80-04p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[209/511] ok 2021_t-038p80-05p20.json codes=16 pts=2922 78s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[210/511] ok 2021_t-039p80-06p20.json codes=14 pts=2774 294s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[211/511] ok 2021_t-039p80-04p20.json codes=16 pts=3330 74s
+[212/511] skip 2021_t-043p80-03p20.json 0s
+[213/511] skip 2021_t-042p80-03p20.json 0s
+[214/511] skip 2021_t-041p80-03p20.json 0s
+[215/511] skip 2021_t-040p80-03p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[216/511] ok 2021_t-038p80-04p20.json codes=16 pts=3119 73s
+[217/511] skip 2022_t-046p80-11p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[218/511] ok 2021_t-042p80-04p20.json codes=31 pts=7455 139s
+[219/511] skip 2022_t-044p80-11p20.json 0s
+[220/511] skip 2022_t-043p80-11p20.json 0s
+[221/511] skip 2022_t-047p80-10p20.json 0s
+[222/511] skip 2022_t-046p80-10p20.json 0s
+[223/511] skip 2022_t-045p80-10p20.json 0s
+[224/511] skip 2022_t-044p80-10p20.json 0s
+[225/511] skip 2022_t-043p80-10p20.json 0s
+[226/511] skip 2022_t-042p80-10p20.json 0s
+[227/511] skip 2022_t-047p80-09p20.json 0s
+[228/511] skip 2022_t-046p80-09p20.json 0s
+[229/511] skip 2022_t-045p80-09p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[230/511] ok 2022_t-044p80-09p20.json codes=30 pts=6373 42s
+[231/511] skip 2022_t-043p80-09p20.json 0s
+[232/511] skip 2022_t-042p80-09p20.json 0s
+[233/511] skip 2022_t-041p80-09p20.json 0s
+[234/511] skip 2022_t-040p80-09p20.json 0s
+[235/511] skip 2022_t-047p80-08p20.json 0s
+[236/511] skip 2022_t-046p80-08p20.json 0s
+[237/511] skip 2022_t-045p80-08p20.json 0s
+[238/511] skip 2022_t-044p80-08p20.json 0s
+[239/511] skip 2022_t-043p80-08p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[240/511] ok 2022_t-045p80-11p20.json codes=26 pts=4987 82s
+[241/511] skip 2022_t-041p80-08p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[242/511] ok 2021_t-039p80-03p20.json codes=16 pts=3118 86s
+[243/511] skip 2022_t-039p80-08p20.json 0s
+[244/511] skip 2022_t-038p80-08p20.json 0s
+[245/511] skip 2022_t-047p80-07p20.json 0s
+[246/511] skip 2022_t-046p80-07p20.json 0s
+[247/511] skip 2022_t-045p80-07p20.json 0s
+[248/511] skip 2022_t-044p80-07p20.json 0s
+[249/511] skip 2022_t-043p80-07p20.json 0s
+[250/511] skip 2022_t-042p80-07p20.json 0s
+[251/511] skip 2022_t-041p80-07p20.json 0s
+[252/511] skip 2022_t-040p80-07p20.json 0s
+[253/511] skip 2022_t-039p80-07p20.json 0s
+[254/511] skip 2022_t-038p80-07p20.json 0s
+[255/511] skip 2022_t-048p80-06p20.json 0s
+[256/511] skip 2022_t-047p80-06p20.json 0s
+[257/511] skip 2022_t-046p80-06p20.json 0s
+[258/511] skip 2022_t-045p80-06p20.json 0s
+[259/511] skip 2022_t-044p80-06p20.json 0s
+[260/511] skip 2022_t-043p80-06p20.json 0s
+[261/511] skip 2022_t-042p80-06p20.json 0s
+[262/511] skip 2022_t-041p80-06p20.json 0s
+[263/511] skip 2022_t-040p80-06p20.json 0s
+[264/511] skip 2022_t-039p80-06p20.json 0s
+[265/511] skip 2022_t-038p80-06p20.json 0s
+[266/511] skip 2022_t-037p80-06p20.json 0s
+[267/511] skip 2022_t-046p80-05p20.json 0s
+[268/511] skip 2022_t-045p80-05p20.json 0s
+[269/511] skip 2022_t-044p80-05p20.json 0s
+[270/511] skip 2022_t-043p80-05p20.json 0s
+[271/511] skip 2022_t-042p80-05p20.json 0s
+[272/511] skip 2022_t-041p80-05p20.json 0s
+[273/511] skip 2022_t-040p80-05p20.json 0s
+[274/511] skip 2022_t-039p80-05p20.json 0s
+[275/511] skip 2022_t-038p80-05p20.json 0s
+[276/511] skip 2022_t-037p80-05p20.json 0s
+[277/511] skip 2022_t-044p80-04p20.json 0s
+[278/511] skip 2022_t-043p80-04p20.json 0s
+[279/511] skip 2022_t-042p80-04p20.json 0s
+[280/511] skip 2022_t-041p80-04p20.json 0s
+[281/511] skip 2022_t-040p80-04p20.json 0s
+[282/511] skip 2022_t-039p80-04p20.json 0s
+[283/511] skip 2022_t-038p80-04p20.json 0s
+[284/511] skip 2022_t-044p80-03p20.json 0s
+[285/511] skip 2022_t-043p80-03p20.json 0s
+[286/511] skip 2022_t-042p80-03p20.json 0s
+[287/511] skip 2022_t-041p80-03p20.json 0s
+[288/511] skip 2022_t-040p80-03p20.json 0s
+[289/511] skip 2022_t-039p80-03p20.json 0s
+[290/511] skip 2023_t-046p80-11p20.json 0s
+[291/511] skip 2023_t-045p80-11p20.json 0s
+[292/511] skip 2023_t-044p80-11p20.json 0s
+[293/511] skip 2023_t-043p80-11p20.json 0s
+[294/511] skip 2023_t-047p80-10p20.json 0s
+[295/511] skip 2023_t-046p80-10p20.json 0s
+[296/511] skip 2023_t-045p80-10p20.json 0s
+[297/511] skip 2023_t-044p80-10p20.json 0s
+[298/511] skip 2023_t-043p80-10p20.json 0s
+[299/511] skip 2023_t-042p80-10p20.json 0s
+[300/511] skip 2023_t-047p80-09p20.json 0s
+[301/511] skip 2023_t-046p80-09p20.json 0s
+[302/511] skip 2023_t-045p80-09p20.json 0s
+[303/511] skip 2023_t-044p80-09p20.json 0s
+[304/511] ok 2021_t-044p80-03p20.json codes=16 pts=3750 116s
+[305/511] skip 2023_t-042p80-09p20.json 0s
+[306/511] skip 2023_t-041p80-09p20.json 0s
+[307/511] skip 2023_t-040p80-09p20.json 0s
+[308/511] skip 2023_t-047p80-08p20.json 0s
+[309/511] skip 2023_t-046p80-08p20.json 0s
+[310/511] skip 2023_t-045p80-08p20.json 0s
+[311/511] skip 2023_t-044p80-08p20.json 0s
+[312/511] skip 2023_t-043p80-08p20.json 0s
+[313/511] skip 2023_t-042p80-08p20.json 0s
+[314/511] skip 2023_t-041p80-08p20.json 0s
+[315/511] skip 2023_t-040p80-08p20.json 0s
+[316/511] skip 2023_t-039p80-08p20.json 0s
+[317/511] skip 2023_t-038p80-08p20.json 0s
+[318/511] skip 2023_t-047p80-07p20.json 0s
+[319/511] skip 2023_t-046p80-07p20.json 0s
+[320/511] skip 2023_t-045p80-07p20.json 0s
+[321/511] skip 2023_t-044p80-07p20.json 0s
+[322/511] skip 2023_t-043p80-07p20.json 0s
+[323/511] skip 2023_t-042p80-07p20.json 0s
+[324/511] skip 2023_t-041p80-07p20.json 0s
+[325/511] skip 2023_t-040p80-07p20.json 0s
+[326/511] skip 2023_t-039p80-07p20.json 0s
+[327/511] skip 2023_t-038p80-07p20.json 0s
+[328/511] skip 2023_t-048p80-06p20.json 0s
+[329/511] skip 2023_t-047p80-06p20.json 0s
+[330/511] skip 2023_t-046p80-06p20.json 0s
+[331/511] skip 2023_t-045p80-06p20.json 0s
+[332/511] skip 2023_t-044p80-06p20.json 0s
+[333/511] skip 2023_t-043p80-06p20.json 0s
+[334/511] skip 2023_t-042p80-06p20.json 0s
+[335/511] skip 2023_t-041p80-06p20.json 0s
+[336/511] skip 2023_t-040p80-06p20.json 0s
+[337/511] skip 2023_t-039p80-06p20.json 0s
+[338/511] skip 2023_t-038p80-06p20.json 0s
+[339/511] skip 2023_t-037p80-06p20.json 0s
+[340/511] skip 2023_t-046p80-05p20.json 0s
+[341/511] skip 2023_t-045p80-05p20.json 0s
+[342/511] skip 2023_t-044p80-05p20.json 0s
+[343/511] skip 2023_t-043p80-05p20.json 0s
+[344/511] skip 2023_t-042p80-05p20.json 0s
+[345/511] skip 2023_t-041p80-05p20.json 0s
+[346/511] skip 2023_t-040p80-05p20.json 0s
+[347/511] skip 2023_t-039p80-05p20.json 0s
+[348/511] skip 2023_t-038p80-05p20.json 0s
+[349/511] skip 2023_t-037p80-05p20.json 0s
+[350/511] skip 2023_t-044p80-04p20.json 0s
+[351/511] skip 2023_t-043p80-04p20.json 0s
+[352/511] skip 2023_t-042p80-04p20.json 0s
+[353/511] skip 2023_t-041p80-04p20.json 0s
+[354/511] skip 2023_t-040p80-04p20.json 0s
+[355/511] skip 2023_t-039p80-04p20.json 0s
+[356/511] skip 2023_t-038p80-04p20.json 0s
+[357/511] skip 2023_t-044p80-03p20.json 0s
+[358/511] skip 2023_t-043p80-03p20.json 0s
+[359/511] skip 2023_t-042p80-03p20.json 0s
+[360/511] skip 2023_t-041p80-03p20.json 0s
+[361/511] skip 2023_t-040p80-03p20.json 0s
+[362/511] skip 2023_t-039p80-03p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[363/511] ok 2022_t-042p80-08p20.json codes=28 pts=5175 55s
+[364/511] skip 2024_t-045p80-11p20.json 0s
+[365/511] skip 2024_t-044p80-11p20.json 0s
+[366/511] skip 2024_t-043p80-11p20.json 0s
+[367/511] skip 2024_t-047p80-10p20.json 0s
+[368/511] skip 2024_t-046p80-10p20.json 0s
+[369/511] skip 2024_t-045p80-10p20.json 0s
+[370/511] skip 2024_t-044p80-10p20.json 0s
+[371/511] skip 2024_t-043p80-10p20.json 0s
+[372/511] skip 2024_t-042p80-10p20.json 0s
+[373/511] skip 2024_t-047p80-09p20.json 0s
+[374/511] skip 2024_t-046p80-09p20.json 0s
+[375/511] skip 2024_t-045p80-09p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[376/511] ok 2022_t-040p80-08p20.json codes=24 pts=5020 60s
+[377/511] skip 2024_t-043p80-09p20.json 0s
+[378/511] skip 2024_t-042p80-09p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[379/511] ok 2023_t-043p80-09p20.json codes=26 pts=4590 85s
+[380/511] skip 2024_t-040p80-09p20.json 0s
+[381/511] skip 2024_t-047p80-08p20.json 0s
+[382/511] skip 2024_t-046p80-08p20.json 0s
+[383/511] skip 2024_t-045p80-08p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[384/511] ok 2024_t-046p80-11p20.json codes=25 pts=3529 95s
+[385/511] skip 2024_t-043p80-08p20.json 0s
+[386/511] skip 2024_t-042p80-08p20.json 0s
+[387/511] skip 2024_t-041p80-08p20.json 0s
+[388/511] skip 2024_t-040p80-08p20.json 0s
+[389/511] skip 2024_t-039p80-08p20.json 0s
+[390/511] skip 2024_t-038p80-08p20.json 0s
+[391/511] skip 2024_t-047p80-07p20.json 0s
+[392/511] skip 2024_t-046p80-07p20.json 0s
+[393/511] skip 2024_t-045p80-07p20.json 0s
+[394/511] skip 2024_t-044p80-07p20.json 0s
+[395/511] skip 2024_t-043p80-07p20.json 0s
+[396/511] skip 2024_t-042p80-07p20.json 0s
+[397/511] skip 2024_t-041p80-07p20.json 0s
+[398/511] skip 2024_t-040p80-07p20.json 0s
+[399/511] skip 2024_t-039p80-07p20.json 0s
+[400/511] skip 2024_t-038p80-07p20.json 0s
+[401/511] skip 2024_t-048p80-06p20.json 0s
+[402/511] skip 2024_t-047p80-06p20.json 0s
+[403/511] skip 2024_t-046p80-06p20.json 0s
+[404/511] skip 2024_t-045p80-06p20.json 0s
+[405/511] skip 2024_t-044p80-06p20.json 0s
+[406/511] skip 2024_t-043p80-06p20.json 0s
+[407/511] skip 2024_t-042p80-06p20.json 0s
+[408/511] skip 2024_t-041p80-06p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[409/511] ok 2024_t-044p80-09p20.json codes=29 pts=6471 98s
+[410/511] skip 2024_t-039p80-06p20.json 0s
+[411/511] skip 2024_t-038p80-06p20.json 0s
+[412/511] skip 2024_t-037p80-06p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[413/511] ok 2024_t-040p80-06p20.json codes=14 pts=2861 52s
+[414/511] skip 2024_t-045p80-05p20.json 0s
+[415/511] skip 2024_t-044p80-05p20.json 0s
+[416/511] skip 2024_t-043p80-05p20.json 0s
+[417/511] skip 2024_t-042p80-05p20.json 0s
+[418/511] skip 2024_t-041p80-05p20.json 0s
+[419/511] skip 2024_t-040p80-05p20.json 0s
+[420/511] skip 2024_t-039p80-05p20.json 0s
+[421/511] skip 2024_t-038p80-05p20.json 0s
+[422/511] skip 2024_t-037p80-05p20.json 0s
+[423/511] skip 2024_t-044p80-04p20.json 0s
+[424/511] skip 2024_t-043p80-04p20.json 0s
+[425/511] skip 2024_t-042p80-04p20.json 0s
+[426/511] skip 2024_t-041p80-04p20.json 0s
+[427/511] skip 2024_t-040p80-04p20.json 0s
+[428/511] skip 2024_t-039p80-04p20.json 0s
+[429/511] skip 2024_t-038p80-04p20.json 0s
+[430/511] skip 2024_t-044p80-03p20.json 0s
+[431/511] skip 2024_t-043p80-03p20.json 0s
+[432/511] skip 2024_t-042p80-03p20.json 0s
+[433/511] skip 2024_t-041p80-03p20.json 0s
+[434/511] skip 2024_t-040p80-03p20.json 0s
+[435/511] skip 2024_t-039p80-03p20.json 0s
+[436/511] skip 2025_t-046p80-11p20.json 0s
+[437/511] skip 2025_t-045p80-11p20.json 0s
+[438/511] skip 2025_t-044p80-11p20.json 0s
+[439/511] skip 2025_t-043p80-11p20.json 0s
+[440/511] skip 2025_t-047p80-10p20.json 0s
+[441/511] skip 2025_t-046p80-10p20.json 0s
+[442/511] skip 2025_t-045p80-10p20.json 0s
+[443/511] skip 2025_t-044p80-10p20.json 0s
+[444/511] skip 2025_t-043p80-10p20.json 0s
+[445/511] skip 2025_t-042p80-10p20.json 0s
+[446/511] skip 2025_t-047p80-09p20.json 0s
+[447/511] skip 2025_t-046p80-09p20.json 0s
+[448/511] skip 2025_t-045p80-09p20.json 0s
+[449/511] skip 2025_t-044p80-09p20.json 0s
+[450/511] skip 2025_t-043p80-09p20.json 0s
+[451/511] skip 2025_t-042p80-09p20.json 0s
+[452/511] skip 2025_t-041p80-09p20.json 0s
+[453/511] skip 2025_t-040p80-09p20.json 0s
+[454/511] skip 2025_t-047p80-08p20.json 0s
+[455/511] skip 2025_t-046p80-08p20.json 0s
+[456/511] skip 2025_t-045p80-08p20.json 0s
+[457/511] skip 2025_t-044p80-08p20.json 0s
+[458/511] skip 2025_t-043p80-08p20.json 0s
+[459/511] skip 2025_t-042p80-08p20.json 0s
+[460/511] skip 2025_t-041p80-08p20.json 0s
+[461/511] skip 2025_t-040p80-08p20.json 0s
+[462/511] skip 2025_t-039p80-08p20.json 0s
+[463/511] skip 2025_t-038p80-08p20.json 0s
+[464/511] skip 2025_t-047p80-07p20.json 0s
+[465/511] skip 2025_t-046p80-07p20.json 0s
+[466/511] skip 2025_t-045p80-07p20.json 0s
+[467/511] skip 2025_t-044p80-07p20.json 0s
+[468/511] skip 2025_t-043p80-07p20.json 0s
+[469/511] skip 2025_t-042p80-07p20.json 0s
+[470/511] skip 2025_t-041p80-07p20.json 0s
+[471/511] skip 2025_t-040p80-07p20.json 0s
+[472/511] skip 2025_t-039p80-07p20.json 0s
+[473/511] skip 2025_t-038p80-07p20.json 0s
+[474/511] skip 2025_t-048p80-06p20.json 0s
+[475/511] skip 2025_t-047p80-06p20.json 0s
+[476/511] skip 2025_t-046p80-06p20.json 0s
+[477/511] skip 2025_t-045p80-06p20.json 0s
+[478/511] skip 2025_t-044p80-06p20.json 0s
+[479/511] skip 2025_t-043p80-06p20.json 0s
+[480/511] skip 2025_t-042p80-06p20.json 0s
+[481/511] skip 2025_t-041p80-06p20.json 0s
+[482/511] skip 2025_t-040p80-06p20.json 0s
+[483/511] skip 2025_t-039p80-06p20.json 0s
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+[484/511] ok 2024_t-041p80-09p20.json codes=13 pts=2779 93s
+[485/511] skip 2025_t-037p80-06p20.json 0s
+[486/511] skip 2025_t-046p80-05p20.json 0s
+[487/511] skip 2025_t-045p80-05p20.json 0s
+[488/511] skip 2025_t-044p80-05p20.json 0s
+[489/511] skip 2025_t-043p80-05p20.json 0s
+[490/511] skip 2025_t-042p80-05p20.json 0s
+[491/511] skip 2025_t-041p80-05p20.json 0s
+[492/511] skip 2025_t-040p80-05p20.json 0s
+[493/511] skip 2025_t-039p80-05p20.json 0s
+[494/511] skip 2025_t-038p80-05p20.json 0s
+[495/511] skip 2025_t-037p80-05p20.json 0s
+[496/511] skip 2025_t-044p80-04p20.json 0s
+[497/511] skip 2025_t-043p80-04p20.json 0s
+[498/511] skip 2025_t-042p80-04p20.json 0s
+[499/511] skip 2025_t-041p80-04p20.json 0s
+[500/511] skip 2025_t-040p80-04p20.json 0s
+[501/511] skip 2025_t-039p80-04p20.json 0s
+[502/511] skip 2025_t-038p80-04p20.json 0s
+[503/511] skip 2025_t-044p80-03p20.json 0s
+[504/511] skip 2025_t-043p80-03p20.json 0s
+[505/511] skip 2025_t-042p80-03p20.json 0s
+[506/511] skip 2025_t-041p80-03p20.json 0s
+[507/511] skip 2025_t-040p80-03p20.json 0s
+[508/511] skip 2025_t-039p80-03p20.json 0s
+[509/511] ok 2024_t-044p80-08p20.json codes=41 pts=6859 85s
+[510/511] ok 2024_t-046p80-05p20.json codes=6 pts=76 57s
+[511/511] ok 2025_t-038p80-06p20.json codes=15 pts=2824 138s

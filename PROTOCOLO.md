@@ -1,6 +1,6 @@
 # Protocolo — Benchmark Caatinga–Cerrado de área queimada para modelos de fundação geoespaciais (BCC-GFM)
 
-*Versão 0.2 — 10/12/2026 — Prof. Nauber Gois (UNIFOR). Fase 1 (fundação). Documento vivo: toda mudança de desenho fica registrada na §10.*
+*Versão 0.3 — 11/12/2026 — Prof. Nauber Gois (UNIFOR). Fase 1 (fundação). Documento vivo: toda mudança de desenho fica registrada na §10.*
 
 > **Regra central.** MapBiomas Fogo (Coleção 5.1 e Monitor do Fogo), MCD64A1, FireCCI e FIRMS são **produtos avaliados**, nunca verdade. A única referência de avaliação é a **amostra ouro**: uma amostra probabilística estratificada interpretada às cegas em Sentinel-2 pré e pós-fogo (§4).
 
@@ -97,7 +97,25 @@ O código, o conjunto ouro (coordenadas, rótulos, estratos e pesos), os rótulo
 
 **O que mudou em relação à v0.1.** Saiu a dupla interpretação de ≥ 20%. Entrou o acordo intra-intérprete de 15%. Ficou explícita a separação ouro/prata. Foram criados a fila ativa e os scripts `sample_reference.py`, `prelabel_units.py` e `build_review_queue.py`, além do módulo `src/bccgfm/reference/`.
 
-## 11. Referências
+## 11. Quadro amostral e sorteio da Fase 2 (refeito em 11/12/2026)
+
+**Problema encontrado.** O primeiro sorteio (commit `c0707bc`, 10/12/2026 19:46) foi feito sobre um quadro **parcial**: `resumo_sorteio.json` registrava `arquivos_quadro: 18` de 511 (ano × tile de 1°). Eram os tiles do oeste (lon ≤ −40°, MA/PI) de 2019 e um tile de 2024, gerados por uma versão anterior do quadro (dNBR ≥ 0,10, hoje em `data/interim/frame_v0_dnbr010/`). Nenhum tile do CE estava pronto, e o sorteio não foi refeito quando o quadro novo terminou. Além disso, o quadro novo (dNBR ≥ 0,20) ficou com **422/511** arquivos: o log contava "511/511" porque o contador incluía as 211 tentativas que falharam com HTTP 429 (`Exceeded Earth Engine concurrency limit … Restricted Mode`). Faltavam 89 lotes, principalmente de 2020 (36) e 2021 (38).
+
+**Limiar espectral do quadro.** A evidência espectral do estrato usa dNBR ≥ **0,20** (`gee_strata.DNBR_THR`). Com 0,10, a versão v0 do quadro marcava ~50% das unidades sem outra evidência por causa da fenologia da estação seca (Caatinga decídua).
+
+**Correção.** Os 89 lotes foram refeitos no próprio Earth Engine (projeto não comercial, sem billing) com concorrência menor (`--workers 4` e depois `--workers 2`). O quadro ficou com **511/511 arquivos reais**, todos com histograma. O Planetary Computer não foi necessário. Ele também não substitui o EE no quadro, porque o MapBiomas Fogo e o MapBiomas Cobertura só estão acessíveis pelo GEE. **Regra nova:** o sorteio só roda com o quadro completo (`arquivos_quadro` = 511), e essa contagem é checada a partir dos arquivos, não do contador do log.
+
+**Sorteio refeito** (`scripts/draw_benchmark_sample.py`, **semente 20261210**, registrada em `resumo_sorteio.json`):
+- População: 4.783.974.516 unidades de 30 m × ano (2019–2025, MA/PI/CE, Cerrado e Caatinga). São **30 estratos** (bioma × uso × classe de tamanho da evidência).
+- **Ouro: 600 unidades** em 2 lotes. O lote 1 tem 449 unidades e é uma subamostra estratificada válida sozinha (a alocação de 450 com mínimo de 9 por estrato arredondou para 449). O mínimo é de **12 por estrato**, e o restante é proporcional a √N_h, com n_h entre 12 e 38. Com 30 estratos e no máximo 600 unidades, o mínimo de 40–50 da §6 não cabe: 30 × 40 = 1.200. A §6 vale para o desenho de 5 estratos de evidência, e aqui fica o compromisso √N_h com piso de 12.
+- **Pool prata: 24.000 unidades**, fora das supercélulas ouro, com os mesmos 30 estratos e nenhuma supercélula repetida com o ouro.
+- A UF e o ano não são estratos, mas aparecem na amostra pela hipergeométrica sobre as células ano × tile. Por UF, o ouro tem CE 140, MA 223 e PI 237. Por ano, de 2019 a 2025: 74, 84, 80, 101, 74, 89 e 98.
+- A chave da reinterpretação cega de 15% (90 unidades, semente 20261211) foi regenerada em `chave_NAO_ABRIR/`, **fora do repositório**.
+- **Pré-rotulagem do pool prata** (`scripts/prelabel_benchmark.py`, dNBR ≥ 0,20). As 24.000 unidades foram pré-rotuladas. **6.819** viraram prata de alto consenso (183 queimado e 6.636 não queimado) e 17.106 ficaram incertas ou divergentes. A fila de revisão tem **300** unidades (225 incertas ou divergentes e 75 de auditoria de 10%). **Sem voto GFM:** a amostra nova ainda não tem chips S2 (`scripts/build_unit_chips.py` não foi rodado para ela), e o voto `v_gfm` entra quando os chips existirem. O dNBR de plot marca 41% do pool como queimado, contra 3–5% dos produtos, o que é consistente com o efeito da Caatinga decídua. Por isso o dNBR sozinho raramente forma consenso.
+- **Splits** (`scripts/build_splits.py`, semente 20261210): são 298 blocos de 50 km. Todos os folds e destinos têm teste não vazio, com S4 fora CE = 140. Nenhum chip de treino se sobrepõe a um de teste no S1, e nenhuma prata de treino no S2 fica no mesmo local de um ouro de teste. As 1.083 pratas que sobrepõem chips ouro ficam fora do treino. O S2 usa a validação de 2022 por blocos (16 ouro e 170 prata).
+- A amostra de 10/12 (592 ouro e 2.980 prata) está **invalidada**. Ela fica só no histórico do git, e os chips U0001–U0003 dela foram arquivados como `*_v0_amostra_parcial`.
+
+## 12. Referências
 **Verificadas na web em 10/12/2026** (lista completa com URLs em `docs/referencias.md`): Szwarcman et al., Prithvi-EO-2.0 (arXiv:2412.02732); Jakubik et al., TerraMind (arXiv:2504.11171); Brown et al., AlphaEarth Foundations (arXiv:2507.22291); LoRA de GFMs para incêndios com Sentinel-2 (arXiv:2605.04989); SHRUG-FM (arXiv:2511.10370); PANGAEA (arXiv:2412.04204); Alencar et al. 2022, Remote Sensing 14(11):2510 (doi:10.3390/rs14112510); Roteta et al. 2019, RSE 222:1–17 (doi:10.1016/j.rse.2018.12.011); ATBD MapBiomas Fogo Col. 4 e 5.1; método do Monitor do Fogo; avaliação MCD64 no Cerrado (JAG 2019); ImpactMesh-Fire / TerraMind-base-Fire (HF).
 
 **Referências metodológicas clássicas** (não estavam na lista verificada; conferir o DOI antes da submissão): Olofsson et al. 2014, *Good practices for estimating area and assessing accuracy of land change*, RSE 148:42–57; Stehman 2014, *Estimating area and map accuracy for stratified random sampling when the strata are different from the map classes*, IJRS 35(13):4923–4939; Guo et al. 2017, *On Calibration of Modern Neural Networks*, ICML (arXiv:1706.04599); Angelopoulos & Bates, *A Gentle Introduction to Conformal Prediction* (arXiv:2107.07511); Hu et al., *LoRA* (arXiv:2106.09685); Key & Benson 2006, *Landscape Assessment* (FIREMON, USDA RMRS-GTR-164-CD).

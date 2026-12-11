@@ -1,0 +1,44 @@
+diferença |M_hist - M| / M_hist nas células enumeradas: 6.138584560882656e-06
+arquivos do quadro: 511 células: 10362
+                                                   N_h  M_supercel  n_h  n_h_lote1  prata_alocado  prata_obtido          pi_h          peso      area_ha       W_h
+stratum                                                                                                                                                           
+Caatinga|antropico|T0_sem_evidencia          182216439    20246271   24         16           1065          1065  1.317115e-07  7.592352e+06  16399479.51  0.038089
+Caatinga|antropico|T1_so_foco                 91350918    10150102   21         16            812           812  2.298827e-07  4.350044e+06   8221582.62  0.019095
+Caatinga|antropico|T2_area_lt25ha              8849421      983269   14         14            390           390  1.582024e-06  6.321015e+05    796447.89  0.001850
+Caatinga|antropico|T3_area_25a250ha            5254749      583861   13         13            346           346  2.473953e-06  4.042115e+05    472927.41  0.001098
+Caatinga|antropico|T4_area_ge250ha           182967876    20329764   24         16           1066          1066  1.311706e-07  7.623662e+06  16467108.84  0.038246
+Caatinga|natural_campestre|T0_sem_evidencia    3066282      340698   13         13            312           312  4.239662e-06  2.358678e+05    275965.38  0.000641
+Caatinga|natural_campestre|T1_so_foco          1550502      172278   13         13            279           279  8.384381e-06  1.192694e+05    139545.18  0.000324
+Caatinga|natural_campestre|T2_area_lt25ha        74709        8301   12         12            217           217  1.606232e-04  6.225750e+03      6723.81  0.000016
+Caatinga|natural_campestre|T3_area_25a250ha      98082       10898   12         12            220           220  1.223466e-04  8.173500e+03      8827.38  0.000021
+Caatinga|natural_campestre|T4_area_ge250ha      525429       58381   12         12            246           246  2.283848e-05  4.378575e+04     47288.61  0.000110
+Caatinga|natural_florestal|T0_sem_evidencia  482949459    53661051   31         17           1607          1607  6.418891e-08  1.557901e+07  43465451.31  0.100952
+Caatinga|natural_florestal|T1_so_foco        204995763    22777307   25         16           1117          1117  1.219537e-07  8.199831e+06  18449618.67  0.042851
+Caatinga|natural_florestal|T2_area_lt25ha     22200597     2466733   16         15            501           501  7.207013e-07  1.387537e+06   1998053.73  0.004641
+Caatinga|natural_florestal|T3_area_25a250ha   20889432     2321048   15         15            492           492  7.180664e-07  1.392629e+06   1880048.88  0.004367
+Caatinga|natural_florestal|T4_area_ge250ha   858913704    95434856   38         18           2076          2076  4.424193e-08  2.260299e+07  77302233.36  0.179540
+Cerrado|antropico|T0_sem_evidencia           171093195    19010355   24         16           1038          1038  1.402744e-07  7.128883e+06  15398387.55  0.035764
+Cerrado|antropico|T1_so_foco                 165893427    18432603   23         16           1025          1025  1.386432e-07  7.212758e+06  14930408.43  0.034677
+Cerrado|antropico|T2_area_lt25ha              16222437     1802493   15         15            457           457  9.246453e-07  1.081496e+06   1460019.33  0.003391
+Cerrado|antropico|T3_area_25a250ha            26066124     2896236   16         15            526           526  6.138235e-07  1.629133e+06   2345951.16  0.005449
+Cerrado|antropico|T4_area_ge250ha            230268456    25585384   25         16           1172          1172  1.085689e-07  9.210738e+06  20724161.04  0.048133
+Cerrado|natural_campestre|T0_sem_evidencia    33145641     3682849   16         15            568           568  4.827181e-07  2.071603e+06   2983107.69  0.006928
+Cerrado|natural_campestre|T1_so_foco          32903802     3655978   16         15            567           567  4.862660e-07  2.056488e+06   2961342.18  0.006878
+Cerrado|natural_campestre|T2_area_lt25ha       2594142      288238   13         13            303           303  5.011291e-06  1.995494e+05    233472.78  0.000542
+Cerrado|natural_campestre|T3_area_25a250ha     3324879      369431   13         13            316           316  3.909917e-06  2.557599e+05    299239.11  0.000695
+Cerrado|natural_campestre|T4_area_ge250ha     24190866     2687874   16         15            514           514  6.614067e-07  1.511929e+06   2177177.94  0.005057
+Cerrado|natural_florestal|T0_sem_evidencia   562027995    62447555   33         17           1718          1718  5.871594e-08  1.703115e+07  50582519.55  0.117481
+Cerrado|natural_florestal|T1_so_foco         781982712    86886968   36         18           1990          1990  4.603682e-08  2.172174e+07  70378444.08  0.163459
+Cerrado|natural_florestal|T2_area_lt25ha      49892436     5543604   19         15            653           653  3.808192e-07  2.625918e+06   4490319.24  0.010429
+Cerrado|natural_florestal|T3_area_25a250ha    58849632     6538848   19         15            692           692  3.228567e-07  3.097349e+06   5296466.88  0.012301
+Cerrado|natural_florestal|T4_area_ge250ha    559615410    62179490   33         17           1715          1715  5.896907e-08  1.695804e+07  50365386.90  0.116977
+{
+ "arquivos_quadro": 511,
+ "N_total_unidades_30m": 4783974516,
+ "estratos": 30,
+ "ouro": 600,
+ "ouro_lote1": 449,
+ "prata_pool": 24000,
+ "prata_falta_por_estrato": {},
+ "seed": 20261210
+}

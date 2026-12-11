@@ -1,148 +1,152 @@
 {
- "pool_prata": 2980,
- "prata_alto_consenso": 1269,
- "prata_queimado": 31,
- "prata_nao_queimado": 1238,
- "incertos_ou_divergentes": 1636,
+ "pool_prata": 24000,
+ "prata_alto_consenso": 6819,
+ "prata_queimado": 183,
+ "prata_nao_queimado": 6636,
+ "incertos_ou_divergentes": 17106,
  "fila_exportada": 300,
  "auditoria_prata": 75,
- "fora_do_orcamento": 1411,
+ "fora_do_orcamento": 16881,
  "votos_disponiveis_frac": {
-  "v_dnbr": 1.0,
+  "v_dnbr": 0.9987916666666666,
   "v_gfm": 0.0,
   "v_mapbiomas": 1.0,
   "v_mcd64a1": 1.0,
-  "v_firecci": 0.8912751677852349,
-  "v_fireccis311": 0.8912751677852349,
+  "v_firecci": 0.56275,
+  "v_fireccis311": 0.84625,
   "v_firms": 1.0
  },
  "votos_queimado_frac": {
-  "v_dnbr": 0.20268456375838925,
+  "v_dnbr": 0.4143757039756372,
   "v_gfm": null,
-  "v_mapbiomas": 0.06442953020134229,
-  "v_mcd64a1": 0.04899328859060403,
-  "v_firecci": 0.04442771084337349,
-  "v_fireccis311": 0.0598644578313253,
-  "v_firms": 0.24563758389261744
+  "v_mapbiomas": 0.04883333333333333,
+  "v_mcd64a1": 0.03166666666666667,
+  "v_firecci": 0.03287427809862283,
+  "v_fireccis311": 0.051797144263909405,
+  "v_firms": 0.27441666666666664
  },
  "dnbr_thr": 0.2,
  "gfm": false,
  "prata_por_estrato": {
   "Caatinga|antropico|T0_sem_evidencia": {
-   "n": 91,
+   "n": 644,
    "queimado": 0
   },
   "Caatinga|antropico|T1_so_foco": {
-   "n": 38,
+   "n": 308,
    "queimado": 0
   },
   "Caatinga|antropico|T2_area_lt25ha": {
-   "n": 17,
+   "n": 27,
    "queimado": 0
   },
   "Caatinga|antropico|T3_area_25a250ha": {
-   "n": 11,
+   "n": 13,
    "queimado": 0
   },
   "Caatinga|antropico|T4_area_ge250ha": {
-   "n": 13,
-   "queimado": 0
+   "n": 18,
+   "queimado": 3
   },
   "Caatinga|natural_campestre|T0_sem_evidencia": {
-   "n": 31,
+   "n": 248,
    "queimado": 0
   },
   "Caatinga|natural_campestre|T1_so_foco": {
-   "n": 17,
+   "n": 141,
    "queimado": 0
   },
   "Caatinga|natural_campestre|T2_area_lt25ha": {
-   "n": 6,
-   "queimado": 0
-  },
-  "Caatinga|natural_campestre|T4_area_ge250ha": {
-   "n": 7,
-   "queimado": 0
-  },
-  "Caatinga|natural_florestal|T0_sem_evidencia": {
-   "n": 181,
-   "queimado": 0
-  },
-  "Caatinga|natural_florestal|T1_so_foco": {
-   "n": 63,
-   "queimado": 0
-  },
-  "Caatinga|natural_florestal|T2_area_lt25ha": {
-   "n": 32,
-   "queimado": 0
-  },
-  "Caatinga|natural_florestal|T3_area_25a250ha": {
-   "n": 16,
-   "queimado": 0
-  },
-  "Caatinga|natural_florestal|T4_area_ge250ha": {
-   "n": 17,
-   "queimado": 3
-  },
-  "Cerrado|antropico|T0_sem_evidencia": {
-   "n": 113,
-   "queimado": 0
-  },
-  "Cerrado|antropico|T1_so_foco": {
-   "n": 57,
-   "queimado": 0
-  },
-  "Cerrado|antropico|T2_area_lt25ha": {
-   "n": 15,
-   "queimado": 0
-  },
-  "Cerrado|antropico|T3_area_25a250ha": {
-   "n": 5,
-   "queimado": 0
-  },
-  "Cerrado|antropico|T4_area_ge250ha": {
-   "n": 11,
-   "queimado": 1
-  },
-  "Cerrado|natural_campestre|T0_sem_evidencia": {
-   "n": 63,
-   "queimado": 0
-  },
-  "Cerrado|natural_campestre|T1_so_foco": {
-   "n": 54,
-   "queimado": 0
-  },
-  "Cerrado|natural_campestre|T2_area_lt25ha": {
-   "n": 6,
-   "queimado": 0
-  },
-  "Cerrado|natural_campestre|T3_area_25a250ha": {
-   "n": 3,
-   "queimado": 0
-  },
-  "Cerrado|natural_campestre|T4_area_ge250ha": {
-   "n": 5,
-   "queimado": 1
-  },
-  "Cerrado|natural_florestal|T0_sem_evidencia": {
-   "n": 191,
-   "queimado": 0
-  },
-  "Cerrado|natural_florestal|T1_so_foco": {
-   "n": 131,
-   "queimado": 0
-  },
-  "Cerrado|natural_florestal|T2_area_lt25ha": {
    "n": 25,
    "queimado": 0
   },
-  "Cerrado|natural_florestal|T3_area_25a250ha": {
-   "n": 13,
+  "Caatinga|natural_campestre|T3_area_25a250ha": {
+   "n": 7,
    "queimado": 0
   },
-  "Cerrado|natural_florestal|T4_area_ge250ha": {
+  "Caatinga|natural_campestre|T4_area_ge250ha": {
+   "n": 6,
+   "queimado": 1
+  },
+  "Caatinga|natural_florestal|T0_sem_evidencia": {
+   "n": 1019,
+   "queimado": 0
+  },
+  "Caatinga|natural_florestal|T1_so_foco": {
+   "n": 431,
+   "queimado": 0
+  },
+  "Caatinga|natural_florestal|T2_area_lt25ha": {
+   "n": 27,
+   "queimado": 0
+  },
+  "Caatinga|natural_florestal|T3_area_25a250ha": {
+   "n": 11,
+   "queimado": 1
+  },
+  "Caatinga|natural_florestal|T4_area_ge250ha": {
    "n": 37,
-   "queimado": 26
+   "queimado": 32
+  },
+  "Cerrado|antropico|T0_sem_evidencia": {
+   "n": 630,
+   "queimado": 0
+  },
+  "Cerrado|antropico|T1_so_foco": {
+   "n": 378,
+   "queimado": 0
+  },
+  "Cerrado|antropico|T2_area_lt25ha": {
+   "n": 30,
+   "queimado": 0
+  },
+  "Cerrado|antropico|T3_area_25a250ha": {
+   "n": 8,
+   "queimado": 0
+  },
+  "Cerrado|antropico|T4_area_ge250ha": {
+   "n": 32,
+   "queimado": 22
+  },
+  "Cerrado|natural_campestre|T0_sem_evidencia": {
+   "n": 376,
+   "queimado": 0
+  },
+  "Cerrado|natural_campestre|T1_so_foco": {
+   "n": 207,
+   "queimado": 0
+  },
+  "Cerrado|natural_campestre|T2_area_lt25ha": {
+   "n": 29,
+   "queimado": 0
+  },
+  "Cerrado|natural_campestre|T3_area_25a250ha": {
+   "n": 12,
+   "queimado": 0
+  },
+  "Cerrado|natural_campestre|T4_area_ge250ha": {
+   "n": 15,
+   "queimado": 5
+  },
+  "Cerrado|natural_florestal|T0_sem_evidencia": {
+   "n": 1159,
+   "queimado": 0
+  },
+  "Cerrado|natural_florestal|T1_so_foco": {
+   "n": 771,
+   "queimado": 0
+  },
+  "Cerrado|natural_florestal|T2_area_lt25ha": {
+   "n": 48,
+   "queimado": 0
+  },
+  "Cerrado|natural_florestal|T3_area_25a250ha": {
+   "n": 30,
+   "queimado": 1
+  },
+  "Cerrado|natural_florestal|T4_area_ge250ha": {
+   "n": 132,
+   "queimado": 118
   }
  }
 }

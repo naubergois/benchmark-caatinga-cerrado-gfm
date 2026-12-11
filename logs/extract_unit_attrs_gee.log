@@ -1,16 +1,67 @@
 /Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
   warnings.warn(
-3572 unidades; 4 lotes
+24600 unidades; 21 lotes
 /Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
   warnings.warn(
-ok attrs_2019_002.parquet 180
+ok attrs_2019_002.parquet 338
 /Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
   warnings.warn(
-ok attrs_2024_000.parquet 392
+ok attrs_2020_001.parquet 1500
 /Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
   warnings.warn(
+ok attrs_2020_000.parquet 1500
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+ok attrs_2021_000.parquet 1500
 ok attrs_2019_000.parquet 1500
 /Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
   warnings.warn(
+ok attrs_2021_002.parquet 485
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
 ok attrs_2019_001.parquet 1500
-total 3572
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+ok attrs_2021_001.parquet 1500
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+ok attrs_2020_002.parquet 510
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+ok attrs_2022_000.parquet 1500
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+ok attrs_2022_001.parquet 1500
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+ok attrs_2022_002.parquet 512
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+ok attrs_2023_002.parquet 497
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+ok attrs_2023_001.parquet 1500
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+ok attrs_2023_000.parquet 1500
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+ok attrs_2024_000.parquet 1500
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+ok attrs_2024_001.parquet 1500
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+ok attrs_2025_000.parquet 1500
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+ok attrs_2024_002.parquet 470
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+ok attrs_2025_002.parquet 788
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+ok attrs_2025_001.parquet 1500
+total 24600

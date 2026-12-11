@@ -1,10 +1,10 @@
 {
- "arquivos_quadro": 18,
- "N_total_unidades_30m": 137405754,
+ "arquivos_quadro": 511,
+ "N_total_unidades_30m": 4783974516,
  "estratos": 30,
- "ouro": 592,
- "ouro_lote1": 437,
- "prata_pool": 2980,
+ "ouro": 600,
+ "ouro_lote1": 449,
+ "prata_pool": 24000,
  "prata_falta_por_estrato": {},
  "seed": 20261210
 }
