@@ -1,0 +1,6 @@
+{
+ "status": "ouro_indisponivel",
+ "rotulos": "/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/data/reference/benchmark/pacote_interpretacao/interpretacao.csv",
+ "data": "2026-12-11 17:58:03",
+ "mensagem": "Rotulos ouro ausentes ou vazios (aguarda a interpretacao cega do Nauber). Nada foi calculado."
+}

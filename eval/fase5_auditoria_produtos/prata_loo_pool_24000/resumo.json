@@ -1,0 +1,46 @@
+{
+ "referencia": "prata_loo_PROVISORIO",
+ "conjunto": "pool_24000",
+ "seed_bootstrap": 20261216,
+ "replicas_bootstrap": 1000,
+ "aviso": "PROVISORIO: consenso alto refeito SEM o voto do produto avaliado (deixa-o-produto-de-fora). Menos circular, mas ainda dependente dos outros votos (dNBR, MCD64A1, FIRMS, demais produtos). NAO e ouro.",
+ "unidades_pool": 24000,
+ "unidades_referencia_por_produto": {
+  "MapBiomas_Fogo_c5.1": 7041,
+  "FireCCI51": 6912,
+  "FireCCIS311": 6916
+ },
+ "geral": {
+  "MapBiomas_Fogo_c5.1": {
+   "n_com_cobertura": 7041,
+   "n_sem_cobertura": 0,
+   "pos_referencia": 231,
+   "f1": 0.7145631068,
+   "precisao": 0.6478873239,
+   "recall": 0.7965367965,
+   "omissao": 0.2034632035,
+   "comissao": 0.3521126761
+  },
+  "FireCCI51": {
+   "n_com_cobertura": 4039,
+   "n_sem_cobertura": 2873,
+   "pos_referencia": 103,
+   "f1": 0.9081632653,
+   "precisao": 0.9569892473,
+   "recall": 0.8640776699,
+   "omissao": 0.1359223301,
+   "comissao": 0.0430107527
+  },
+  "FireCCIS311": {
+   "n_com_cobertura": 5757,
+   "n_sem_cobertura": 1159,
+   "pos_referencia": 148,
+   "f1": 0.9256756757,
+   "precisao": 0.9256756757,
+   "recall": 0.9256756757,
+   "omissao": 0.0743243243,
+   "comissao": 0.0743243243
+  }
+ },
+ "tempo_s": 1.3
+}

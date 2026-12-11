@@ -1,0 +1,40 @@
+{
+ "referencia": "prata_PROVISORIO",
+ "conjunto": "chips900",
+ "seed_bootstrap": 20261216,
+ "replicas_bootstrap": 1000,
+ "aviso": "PROVISORIO: prata de alto consenso, NAO e ouro. CIRCULAR: MapBiomas Fogo, FireCCI51 e FireCCIS311 sao votos do consenso; onde ha cobertura, concordam com a prata por construcao (F1=1). Mede cobertura, nao acuracia.",
+ "geral": {
+  "MapBiomas_Fogo_c5.1": {
+   "n_com_cobertura": 900,
+   "n_sem_cobertura": 0,
+   "pos_referencia": 175,
+   "f1": 1.0,
+   "precisao": 1.0,
+   "recall": 1.0,
+   "omissao": 0.0,
+   "comissao": 0.0
+  },
+  "FireCCI51": {
+   "n_com_cobertura": 521,
+   "n_sem_cobertura": 379,
+   "pos_referencia": 87,
+   "f1": 1.0,
+   "precisao": 1.0,
+   "recall": 1.0,
+   "omissao": 0.0,
+   "comissao": 0.0
+  },
+  "FireCCIS311": {
+   "n_com_cobertura": 749,
+   "n_sem_cobertura": 151,
+   "pos_referencia": 131,
+   "f1": 1.0,
+   "precisao": 1.0,
+   "recall": 1.0,
+   "omissao": 0.0,
+   "comissao": 0.0
+  }
+ },
+ "tempo_s": 0.8
+}

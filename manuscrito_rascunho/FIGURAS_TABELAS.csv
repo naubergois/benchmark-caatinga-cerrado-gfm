@@ -1,0 +1,14 @@
+item,titulo_provisorio,arquivo_fonte,fase,referencia_atual,status
+Fig1,Mapa da área de estudo, estratos e unidades (ouro e prata),a gerar de data/benchmark/splits/manifest_unidades.parquet,2,-,a fazer
+Tab1,Fontes de dados e papel (entrada vs produto avaliado),data/README.md + INVENTARIO.md,1-2,-,a fazer
+Tab2,F1/IoU das baselines por split,eval/fase3_baselines/metricas_media_por_split.csv,3,prata_PROVISORIO,refazer com ouro
+Tab3,F1 por modelo × split × orçamento de rótulos,eval/fase4_eficiencia_rotulos/tabela_f1_modelo_split_orcamento.csv,4,prata_PROVISORIO,refazer com ouro
+Fig2,Curvas de eficiência de rótulo,eval/fase4_eficiencia_rotulos/curvas_eficiencia_rotulos.png,4,prata_PROVISORIO,refazer com ouro e 3 seeds
+Tab4,Cobertura conformal (90/95%) tamanho médio e fração de incertos,eval/fase5_conformal/conformal_por_split.csv,5,prata_PROVISORIO,refazer com ouro
+Fig3,Cobertura empírica vs nominal por modelo e split,eval/fase5_conformal/cobertura_conformal.png,5,prata_PROVISORIO,refazer com ouro
+TabS1,Conformal por fold (S1 folds; S4 por UF),eval/fase5_conformal/conformal_por_fold.csv,5,prata_PROVISORIO,refazer com ouro
+Tab5,Acurácia dos produtos operacionais por UF/ano/bioma,eval/fase5_auditoria_produtos/ouro/metricas_produtos.csv,5,ouro,aguarda interpretação
+Fig4,F1/omissão/comissão dos produtos por UF × ano,eval/fase5_auditoria_produtos/ouro/metricas_produtos.csv,5,ouro,aguarda interpretação
+TabS2,Auditoria contra prata (circular; cobertura),eval/fase5_auditoria_produtos/prata_chips900/metricas_produtos.csv,5,prata_PROVISORIO,apêndice
+TabS3,Sensibilidade deixa-o-produto-de-fora,eval/fase5_auditoria_produtos/prata_loo_pool_24000/metricas_produtos.csv,5,prata_loo_PROVISORIO,apêndice
+Tab6,Custo computacional,eval/tabela_custo.csv,3-5,-,atualizado na Fase 5

@@ -89,3 +89,30 @@ a U-Net treinada com todos os rótulos em S1 e S4. O maior ganho está em S4 (ge
 do AlphaEarth logreg. Ressalvas: S4 fora_CE tem só 3 positivos no teste;
 uma seed; dNBR não entra nesta fase. Detalhes, ICs e curvas: [`eval/fase4_eficiencia_rotulos/`](eval/fase4_eficiencia_rotulos/README.md).
 
+
+## Resultados — Fase 5 (conformal, auditoria de produtos e esqueleto do manuscrito, provisório)
+
+**Tudo contra a prata de alto consenso (PROVISÓRIO, NÃO é ouro).** Mac mini M4, ~21 min de re-treino, custo de nuvem 0.
+
+**Conformal split (MAPIE 1.6.0, LAC)** para Clay LoRA, Prithvi LoRA e AlphaEarth logreg em S1 e S4, calibrando em 20% do
+treino de cada fold (modelo re-treinado nos 80% restantes, hiperparâmetros da Fase 4). Cobertura empírica (n = 900 por split):
+
+| modelo | S1 90% | S1 95% | S4 90% | S4 95% |
+|---|---|---|---|---|
+| Clay LoRA | 0,888 | 0,950 | 0,867 | 0,950 |
+| Prithvi LoRA | 0,882 | 0,957 | 0,877 | 0,960 |
+| AlphaEarth logreg | 0,906 | 0,959 | 0,819 | 0,894 |
+
+Tamanho médio do conjunto 0,87–0,98; conjuntos incertos {0,1} ≈ 0 (≤ 0,3%); a incerteza aparece como conjunto vazio
+(2–17%), o comportamento esperado do LAC binário com classificador forte. A 95% os GFMs atingem a nominal nos dois splits; o
+AlphaEarth falha em S4 (permutabilidade quebrada entre UFs). O Mondrian por classe eleva a cobertura de queimados de 0,83–0,89
+para 0,91–0,95 a 90%. S4 fora_CE tem 3 positivos. Detalhes: [`eval/fase5_conformal/`](eval/fase5_conformal/README.md).
+
+**Auditoria de MapBiomas Fogo c5.1, FireCCI51 e FireCCIS311.** Contra a prata o resultado é **circular** (os três produtos
+são votos do consenso unânime): F1 = 1,000 onde há cobertura, que é de 100% (MapBiomas), 58% (FireCCI51, só 2019–2022) e 83%
+(FireCCIS311, sem 2025) das 900 unidades. Na sensibilidade menos circular "deixa-o-produto-de-fora" (pool de 24.000):
+MapBiomas F1 0,715 (precisão 0,648, recall 0,797), FireCCI51 0,908, FireCCIS311 0,926, com o MapBiomas pior no MA/Cerrado
+(0,652). O script já roda contra o ouro (`--referencia ouro`) e hoje registra `ouro_indisponivel`.
+Detalhes: [`eval/fase5_auditoria_produtos/`](eval/fase5_auditoria_produtos/README.md).
+
+**Esqueleto do manuscrito** (só estrutura e tópicos, sem texto final): [`manuscrito_rascunho/`](manuscrito_rascunho/README.md).
