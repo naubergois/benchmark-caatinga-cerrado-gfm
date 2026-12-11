@@ -1,0 +1,20 @@
+ok viirs-snpp_2019.parquet 335887
+ok modis_2019.parquet 79431
+ok viirs-snpp_2020.parquet 334932
+FALHA viirs-noaa20 2020 404 Client Error: Not Found for url: https://firms.modaps.eosdis.nasa.gov/data/country/viirs-noaa20/2020/viirs-noaa20_2020_Brazil.csv
+ok modis_2020.parquet 76229
+ok viirs-snpp_2021.parquet 310316
+FALHA viirs-noaa20 2021 404 Client Error: Not Found for url: https://firms.modaps.eosdis.nasa.gov/data/country/viirs-noaa20/2021/viirs-noaa20_2021_Brazil.csv
+ok modis_2021.parquet 74122
+ok viirs-snpp_2022.parquet 345117
+FALHA viirs-noaa20 2022 404 Client Error: Not Found for url: https://firms.modaps.eosdis.nasa.gov/data/country/viirs-noaa20/2022/viirs-noaa20_2022_Brazil.csv
+ok modis_2022.parquet 85082
+ok viirs-snpp_2023.parquet 374689
+FALHA viirs-noaa20 2023 404 Client Error: Not Found for url: https://firms.modaps.eosdis.nasa.gov/data/country/viirs-noaa20/2023/viirs-noaa20_2023_Brazil.csv
+ok modis_2023.parquet 100721
+ok viirs-snpp_2024.parquet 329390
+FALHA viirs-noaa20 2024 404 Client Error: Not Found for url: https://firms.modaps.eosdis.nasa.gov/data/country/viirs-noaa20/2024/viirs-noaa20_2024_Brazil.csv
+ok modis_2024.parquet 102351
+ok viirs-snpp_2025.parquet 331276
+FALHA viirs-noaa20 2025 404 Client Error: Not Found for url: https://firms.modaps.eosdis.nasa.gov/data/country/viirs-noaa20/2025/viirs-noaa20_2025_Brazil.csv
+ok modis_2025.parquet 96201

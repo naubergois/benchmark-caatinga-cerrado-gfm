@@ -1,0 +1,39 @@
+/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py:335: UserWarning: Your project has exceeded its noncommercial compute quota and is now in restricted mode. Visit https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode to learn more.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py", line 361, in _execute_cloud_call
+    return call.execute(num_retries=num_retries)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/googleapiclient/_helpers.py", line 130, in positional_wrapper
+    return wrapped(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/googleapiclient/http.py", line 1018, in execute
+    raise HttpError(resp, content, uri=self.uri)
+googleapiclient.errors.HttpError: <HttpError 429 when requesting https://earthengine.googleapis.com/v1/projects/benchmark-caatinga-cerrado/algorithms?prettyPrint=false&alt=json returned "Too Many Requests: Exceeded Earth Engine concurrency limit. Your project is in Restricted Mode. Learn more at https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode". Details: "Too Many Requests: Exceeded Earth Engine concurrency limit. Your project is in Restricted Mode. Learn more at https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode">
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/scripts/build_frame_gee.py", line 28, in <module>
+    init_ee()
+  File "/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/src/bccgfm/acquisition/mapbiomas_fogo.py", line 66, in init_ee
+    raise err[0]
+  File "/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/src/bccgfm/acquisition/mapbiomas_fogo.py", line 59, in _run
+    ee.Initialize(project=project)
+  File "/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/_utils.py", line 39, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/__init__.py", line 272, in Initialize
+    raise e
+  File "/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/__init__.py", line 254, in Initialize
+    ApiFunction.initialize()
+  File "/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/apifunction.py", line 163, in initialize
+    signatures = data.getAlgorithms()
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py", line 1458, in getAlgorithms
+    return _cloud_api_utils.convert_algorithms(_execute_cloud_call(call))
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/ee/data.py", line 363, in _execute_cloud_call
+    raise _translate_cloud_exception(e)  # pylint: disable=raise-missing-from
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ee.ee_exception.EEException: Too Many Requests: Exceeded Earth Engine concurrency limit. Your project is in Restricted Mode. Learn more at https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode

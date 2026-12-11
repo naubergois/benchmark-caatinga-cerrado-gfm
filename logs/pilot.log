@@ -1,0 +1,26 @@
+== pilot_ma_2024 (MA/Cerrado) EPSG:32723
+  S2 pre: 2024-08-16 2 item(s) via pc, shape (11, 1024, 1024)
+  S2 post: 2024-10-10 2 item(s) via pc, shape (11, 1024, 1024)
+  MCD64A1 ok: ['MCD64A1.A2024275.h13v09.061.2024347123138', 'MCD64A1.A2024245.h13v09.061.2024317164244', 'MCD64A1.A2024214.h13v09.061.2024291141639'] px queimados(10m): 529514
+  FIRMS pontos pré->pós: {'viirs_snpp': 188, 'modis': 31}
+  MapBiomas Fogo: bloqueado: GCS 403 e GEE sem credencial
+  AlphaEarth ok, frac válida 1.0
+== pilot_pi_2024 (PI/Caatinga) EPSG:32723
+  S2 pre: 2024-07-09 1 item(s) via pc, shape (11, 1024, 1024)
+  S2 post: 2024-10-22 1 item(s) via pc, shape (11, 1024, 1024)
+  MCD64A1 ok: ['MCD64A1.A2024275.h13v09.061.2024347123138', 'MCD64A1.A2024245.h13v09.061.2024317164244', 'MCD64A1.A2024214.h13v09.061.2024291141639'] px queimados(10m): 477153
+  FIRMS pontos pré->pós: {'viirs_snpp': 499, 'modis': 110}
+  MapBiomas Fogo: bloqueado: GCS 403 e GEE sem credencial
+  AlphaEarth ok, frac válida 1.0
+== pilot_ce_2024 (CE/Caatinga) EPSG:32724
+  S2 pre: 2024-07-31 2 item(s) via pc, shape (11, 1024, 1024)
+  S2 post: 2024-10-09 2 item(s) via pc, shape (11, 1024, 1024)
+  MCD64A1 ok: ['MCD64A1.A2024275.h14v09.061.2024347123725', 'MCD64A1.A2024245.h14v09.061.2024317164352', 'MCD64A1.A2024214.h14v09.061.2024291143343'] px queimados(10m): 108788
+  FIRMS pontos pré->pós: {'viirs_snpp': 27, 'modis': 20}
+  MapBiomas Fogo: bloqueado: GCS 403 e GEE sem credencial
+  AlphaEarth ok, frac válida 1.0
+       chips     valid  viirs       mcd      dnbr
+state                                            
+CE        16  0.999989     27  0.103748  0.017947
+MA        16  0.999958    188  0.504984  0.194824
+PI        16  1.000000    497  0.455049  0.434388

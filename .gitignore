@@ -1,28 +1,41 @@
-# ambiente
+# caches e temporários
 .venv/
+venv/
 __pycache__/
-*.pyc
+*.py[cod]
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
 .DS_Store
-# dados grandes (NUNCA versionar dados brutos)
-data/raw/
-data/interim/
-data/chips/
-data/reference/*/quadro_amostral.parquet
-data/reference/*/prerotulos.parquet
-data/reference/*/prata.parquet
-models/weights/
-*.tif
-*.tiff
-*.nc
-*.hdf
-*.zip
-*.pt
-*.ckpt
-*.safetensors
+*.tmp
+*.part
+*.partial
+*.crdownload
 lightning_logs/
 experiments/runs/
-logs/*.log
-# segredos
+
+# segredos / credenciais
 .env
+.env.*
 *.key
+*.pem
+credentials
+credentials.json
+*credential*.json
+*service_account*.json
+*service-account*.json
+.config/earthengine/
+
+# pesados: dados brutos, rasters, chips e pesos (registrados em INVENTARIO.md)
+models/weights/
+data/raw/firecci/
+data/raw/firms/viirs-snpp_2024_Brazil.csv
+data/raw/alphaearth/aef_index.parquet
+data/chips/
+data/interim/pilot/
+data/interim/frame/
+data/interim/frame_v0_dnbr010/
+
+# chave da reinterpretação cega: retida até o fim da reinterpretação (ver INVENTARIO.md)
+data/reference/benchmark/chave_NAO_ABRIR/

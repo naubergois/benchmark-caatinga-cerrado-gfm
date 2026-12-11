@@ -12,7 +12,7 @@ from __future__ import annotations
 import numpy as np
 import pandas as pd
 
-VOTE_COLS = ["v_dnbr", "v_gfm", "v_mapbiomas", "v_mcd64a1", "v_firecci", "v_firms"]
+VOTE_COLS = ["v_dnbr", "v_gfm", "v_mapbiomas", "v_mcd64a1", "v_firecci", "v_fireccis311", "v_firms"]
 PROB_COLS = ["p_dnbr", "p_gfm"]
 
 
