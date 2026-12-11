@@ -81,7 +81,7 @@ dt = cKDTree(np.c_[GT.x, GT.y]).query(np.c_[U.x, U.y], p=np.inf)[0] if len(GT) e
 U["S2_mesmo_local_teste"] = (U.papel == "prata") & (U.year <= 2022) & (dt < 2 * HALF)
 val_blocks = set(rng.choice(blk.block, size=int(round(0.2 * len(blk))), replace=False))
 U["S2_papel"] = np.select([U.year <= 2021, (U.year == 2022) & U.block.isin(val_blocks), U.year == 2022, U.year >= 2023],
-                          ["treino", "validacao", "treino", "teste"])
+                          ["treino", "validacao", "treino", "teste"], default="fora")
 
 # ---- S3/S4: distância a divisas internas (bioma e UF)
 D = load_domain().to_crs(5880)

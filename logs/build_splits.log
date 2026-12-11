@@ -1,0 +1,73 @@
+{
+ "S1_fold0": {
+  "teste": 90,
+  "treino": 819,
+  "min_dist_chip_km": 3.51,
+  "chips_sobrepostos": 0
+ },
+ "S1_fold1": {
+  "teste": 119,
+  "treino": 789,
+  "min_dist_chip_km": 5.02,
+  "chips_sobrepostos": 0
+ },
+ "S1_fold2": {
+  "teste": 103,
+  "treino": 760,
+  "min_dist_chip_km": 4.32,
+  "chips_sobrepostos": 0
+ },
+ "S1_fold3": {
+  "teste": 143,
+  "treino": 791,
+  "min_dist_chip_km": 4.57,
+  "chips_sobrepostos": 0
+ },
+ "S1_fold4": {
+  "teste": 137,
+  "treino": 744,
+  "min_dist_chip_km": 3.95,
+  "chips_sobrepostos": 0
+ },
+ "S2": {
+  "fora": 2560,
+  "treino": 944,
+  "teste": 68
+ },
+ "S2_prata_treino_mesmo_local_teste": 0,
+ "S3_Cerrado_para_Caatinga": {
+  "fora": 2709,
+  "treino": 607,
+  "teste": 179,
+  "calibracao_destino": 77
+ },
+ "S3_Caatinga_para_Cerrado": {
+  "fora": 2838,
+  "treino": 398,
+  "teste": 236,
+  "calibracao_destino": 100
+ },
+ "S4_fora_MA": {
+  "fora": 2690,
+  "treino": 689,
+  "teste": 193
+ },
+ "S4_fora_PI": {
+  "fora": 2835,
+  "teste": 399,
+  "treino": 338
+ },
+ "S4_fora_CE": {
+  "fora": 2545,
+  "treino": 1027
+ },
+ "prata_sobrepoe_ouro": 486,
+ "blocos": 74,
+ "ouro_por_fold_S1": {
+  "0": 90,
+  "1": 119,
+  "2": 103,
+  "3": 143,
+  "4": 137
+ }
+}

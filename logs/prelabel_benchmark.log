@@ -1,0 +1,30 @@
+{
+ "pool_prata": 2980,
+ "prata_alto_consenso": 1269,
+ "prata_queimado": 31,
+ "prata_nao_queimado": 1238,
+ "incertos_ou_divergentes": 1636,
+ "fila_exportada": 300,
+ "auditoria_prata": 75,
+ "fora_do_orcamento": 1411,
+ "votos_disponiveis_frac": {
+  "v_dnbr": 1.0,
+  "v_gfm": 0.0,
+  "v_mapbiomas": 1.0,
+  "v_mcd64a1": 1.0,
+  "v_firecci": 0.8912751677852349,
+  "v_fireccis311": 0.8912751677852349,
+  "v_firms": 1.0
+ },
+ "votos_queimado_frac": {
+  "v_dnbr": 0.20268456375838925,
+  "v_gfm": null,
+  "v_mapbiomas": 0.06442953020134229,
+  "v_mcd64a1": 0.04899328859060403,
+  "v_firecci": 0.04442771084337349,
+  "v_fireccis311": 0.0598644578313253,
+  "v_firms": 0.24563758389261744
+ },
+ "dnbr_thr": 0.2,
+ "gfm": false
+}
