@@ -1,9 +1,13 @@
-# Avaliação contra a referência de IA (ia_NAO_OURO) — Fases 3 a 5 nas 600 unidades da amostra ouro
+# Avaliação principal — referência amostral interpretada por IA (não é ouro humano) — Fases 3 a 5 nas 600 unidades da amostra
 
-> **NÃO É OURO.** A referência foi interpretada por um **assistente de IA** (`interprete = "IA_assistente (não é ouro humano)"`),
-> olhando só as fichas Sentinel-2/FIRMS do pacote cego, a pedido do Nauber (11/12/2026). Todas as tabelas levam
-> `referencia=ia_NAO_OURO`. Servem para (i) ensaiar o pipeline do desenho amostral e (ii) uma futura comparação humano × IA.
-> O ouro continua sendo a interpretação cega humana (`--referencia ouro`, que hoje recusa porque `interpretacao.csv` está vazio).
+> **Referência principal do benchmark, interpretada por IA — NÃO é ouro humano.** Por decisão do Nauber
+> (12/12/2026), esta é a avaliação principal. A referência foi interpretada por um **único assistente de IA**
+> (`interprete = "IA_assistente (não é ouro humano)"`), olhando só as imagens Sentinel-2 pré/pós, o dNBR e os focos
+> FIRMS do pacote cego, a pedido do Nauber (11/12/2026). Todas as tabelas levam `referencia=ia_NAO_OURO`, o código
+> interno desta referência. No artigo e em qualquer citação, use "referência amostral interpretada por IA (não é ouro humano)".
+> Os resultados contra a prata de alto consenso (`eval/fase3_baselines/`, `eval/fase4_eficiencia_rotulos/`,
+> `eval/fase5_*/`) passam a ser secundários/provisórios. Um ouro humano continua possível no futuro
+> (`--referencia ouro`, que hoje recusa porque `interpretacao.csv` está vazio).
 > O arquivo de rótulos (`pacote_interpretacao/interpretacao_ia.csv`) e as predições por unidade (`data/interim/predicoes_ouro/`)
 > **não são versionados**; aqui só há agregados.
 
@@ -56,7 +60,7 @@ Mondrian por bioma aproxima os dois (Cerrado 0,86–0,89, Caatinga 0,94–0,95),
 calibração isso não é conclusivo.
 
 ## Ressalvas
-1. **Referência de IA, não ouro**: não usar como resultado do artigo; a interpretação da IA foi conservadora em Caatinga decídua
+1. **Referência interpretada por IA (não é ouro humano), avaliação principal por decisão do Nauber**: um único intérprete de IA, sem acordo entre intérpretes; a interpretação da IA pode ter sido conservadora em Caatinga decídua
    e pode ter subestimado queimas (sobretudo 2023–2025), o que infla a comissão aparente dos mapas.
 2. **17 positivos** (13 no teste conformal, 4 na calibração): ICs muito largos; domínios com 0–3 positivos não são interpretáveis.
 3. Produtos com cobertura parcial (FireCCI51 2019–22, FireCCIS311 até 2024) são avaliados em domínios diferentes.

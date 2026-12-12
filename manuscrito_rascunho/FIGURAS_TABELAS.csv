@@ -1,14 +1,19 @@
 item,titulo_provisorio,arquivo_fonte,fase,referencia_atual,status
-Fig1,Mapa da área de estudo, estratos e unidades (ouro e prata),a gerar de data/benchmark/splits/manifest_unidades.parquet,2,-,a fazer
+Fig1,Mapa da área de estudo estratos e unidades (amostra de referência e prata),a gerar de data/benchmark/splits/manifest_unidades.parquet,2,-,a fazer
 Tab1,Fontes de dados e papel (entrada vs produto avaliado),data/README.md + INVENTARIO.md,1-2,-,a fazer
-Tab2,F1/IoU das baselines por split,eval/fase3_baselines/metricas_media_por_split.csv,3,prata_PROVISORIO,refazer com ouro
-Tab3,F1 por modelo × split × orçamento de rótulos,eval/fase4_eficiencia_rotulos/tabela_f1_modelo_split_orcamento.csv,4,prata_PROVISORIO,refazer com ouro
-Fig2,Curvas de eficiência de rótulo,eval/fase4_eficiencia_rotulos/curvas_eficiencia_rotulos.png,4,prata_PROVISORIO,refazer com ouro e 3 seeds
-Tab4,Cobertura conformal (90/95%) tamanho médio e fração de incertos,eval/fase5_conformal/conformal_por_split.csv,5,prata_PROVISORIO,refazer com ouro
-Fig3,Cobertura empírica vs nominal por modelo e split,eval/fase5_conformal/cobertura_conformal.png,5,prata_PROVISORIO,refazer com ouro
-TabS1,Conformal por fold (S1 folds; S4 por UF),eval/fase5_conformal/conformal_por_fold.csv,5,prata_PROVISORIO,refazer com ouro
-Tab5,Acurácia dos produtos operacionais por UF/ano/bioma,eval/fase5_auditoria_produtos/ouro/metricas_produtos.csv,5,ouro,aguarda interpretação
-Fig4,F1/omissão/comissão dos produtos por UF × ano,eval/fase5_auditoria_produtos/ouro/metricas_produtos.csv,5,ouro,aguarda interpretação
-TabS2,Auditoria contra prata (circular; cobertura),eval/fase5_auditoria_produtos/prata_chips900/metricas_produtos.csv,5,prata_PROVISORIO,apêndice
-TabS3,Sensibilidade deixa-o-produto-de-fora,eval/fase5_auditoria_produtos/prata_loo_pool_24000/metricas_produtos.csv,5,prata_loo_PROVISORIO,apêndice
+Tab2,Área queimada estimada 2019-2025 (total UF ano bioma),eval/referencia_ia/area/area_queimada.csv,ref_ia,ia_referencia_principal,pronto (referência IA)
+Tab3,Acurácia dos produtos operacionais por UF/ano/bioma,eval/referencia_ia/fase5_auditoria_produtos/metricas_produtos.csv,5,ia_referencia_principal,pronto (referência IA)
+Fig4,F1/omissão/comissão dos produtos por UF × ano,eval/referencia_ia/fase5_auditoria_produtos/metricas_produtos.csv,5,ia_referencia_principal,a fazer (figura)
+Tab4,F1/IoU/UA/PA dos modelos e baselines (todos os rótulos),eval/referencia_ia/fase4/metricas_modelos_por_orcamento.csv + eval/referencia_ia/fase3/metricas_baselines.csv,3-4,ia_referencia_principal,pronto (referência IA)
+Fig2,F1 por orçamento de rótulos (25-todos),eval/referencia_ia/fase4/metricas_modelos_por_orcamento.csv,4,ia_referencia_principal,a fazer (figura)
+Tab5,Cobertura conformal (90/95%) por modelo bioma e classe,eval/referencia_ia/fase5_conformal/conformal_ouro_calib.csv,5,ia_referencia_principal,pronto (referência IA)
+Fig3,Cobertura empírica vs nominal por modelo e bioma,eval/referencia_ia/fase5_conformal/conformal_ouro_calib.csv,5,ia_referencia_principal,a fazer (figura)
+TabS1,Baselines por split S1-S4,eval/fase3_baselines/metricas_media_por_split.csv,3,prata_secundario,suplemento
+TabS2,F1 por modelo × split × orçamento,eval/fase4_eficiencia_rotulos/tabela_f1_modelo_split_orcamento.csv,4,prata_secundario,suplemento
+FigS1,Curvas de eficiência de rótulo por split,eval/fase4_eficiencia_rotulos/curvas_eficiencia_rotulos.png,4,prata_secundario,suplemento
+TabS3,Conformal por split (prata),eval/fase5_conformal/conformal_por_split.csv,5,prata_secundario,suplemento
+TabS4,Conformal por fold (S1 folds; S4 por UF),eval/fase5_conformal/conformal_por_fold.csv,5,prata_secundario,suplemento
+TabS5,Auditoria contra prata (circular; cobertura),eval/fase5_auditoria_produtos/prata_chips900/metricas_produtos.csv,5,prata_secundario,suplemento
+TabS6,Sensibilidade deixa-o-produto-de-fora,eval/fase5_auditoria_produtos/prata_loo_pool_24000/metricas_produtos.csv,5,prata_loo_secundario,suplemento
 Tab6,Custo computacional,eval/tabela_custo.csv,3-5,-,atualizado na Fase 5
+TabF1,(futuro) resultados contra ouro humano se interpretacao.csv for preenchida,eval/referencia_ouro/ (gerado por scripts/avaliar_referencia_amostral.py --referencia ouro),futuro,ouro_humano_futuro,aguarda interpretação humana (opcional)

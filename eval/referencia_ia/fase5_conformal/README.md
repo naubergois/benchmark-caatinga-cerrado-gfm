@@ -1,3 +1,3 @@
-# fase5_conformal — referência ia_NAO_OURO (NÃO é ouro)
+# fase5_conformal — referência amostral interpretada por IA (não é ouro humano) — avaliação principal
 
 Ver [../README.md](../README.md) para método, tabelas principais e ressalvas (17 positivos, ICs largos).
