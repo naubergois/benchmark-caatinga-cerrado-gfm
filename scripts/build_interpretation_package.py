@@ -32,6 +32,8 @@ from bccgfm.reference.review_queue import blind_reinterpretation  # noqa: E402
 
 ap = argparse.ArgumentParser(); ap.add_argument("--which", default="ouro", choices=["ouro", "fila"])
 ap.add_argument("--limit", type=int, default=None); ap.add_argument("--out", default=None)
+ap.add_argument("--sem-reint", action="store_true",
+                help="NAO gera a reinterpretacao de 15%% nem escreve/sobrescreve a chave (usar na 1a passada; a reinterpretacao so sai >= 2 semanas depois)")
 a = ap.parse_args()
 REF = DATA / "reference" / "benchmark"
 INTERP_COLS = ["ref_queimado", "confianca_1a3", "data_aprox_fogo", "fracao_queimada_plot", "caso_dificil", "obs",
@@ -100,7 +102,7 @@ def write_rgb(path, im, prof):
         d.write(np.moveaxis(im, -1, 0))
 
 
-def build(units, outdir, id_col, show_ids):
+def build(units, outdir, id_col, show_ids, lotes=None):
     if len(units) == 0:
         return pd.DataFrame()
     (outdir / "fichas").mkdir(parents=True, exist_ok=True); (outdir / "rasters").mkdir(exist_ok=True)
@@ -109,6 +111,8 @@ def build(units, outdir, id_col, show_ids):
         lf = INTERIM / "chips_log" / f"{u[id_col]}.json"
         meta = json.loads(lf.read_text()) if lf.exists() else {"status": "ausente"}
         base = {"id": sid, "lon": u.lon, "lat": u.lat, "ano": int(u.year)}
+        if lotes is not None:
+            base["lote"] = int(u[lotes])
         if meta.get("status") != "ok":
             rows.append({**base, "date_pre": "", "date_post": "", "status_imagem": "sem_chip", "ficha": ""}); continue
         cdir = CHIPS / "benchmark" / u[id_col]
@@ -173,12 +177,15 @@ if a.which == "ouro":
     if a.limit:
         gold = gold.head(a.limit)
     P = Path(a.out) if a.out else REF / "pacote_interpretacao"
-    S = build(gold, P, "unit_id", gold.unit_id.tolist())
-    reint, key = blind_reinterpretation(gold, frac=0.15, seed=20261211)
-    R = build(reint, P / "reinterpretacao_15pct", "unit_id", reint.reint_id.tolist())
-    kd = REF / "chave_NAO_ABRIR"; kd.mkdir(exist_ok=True)
-    key.to_csv(kd / "reinterpretacao_chave.csv", index=False)
-    print("ouro:", len(S), "ok:", int((S.status_imagem == "ok").sum()), "| reinterpretação:", len(R))
+    S = build(gold, P, "unit_id", gold.unit_id.tolist(), lotes="lote")
+    if a.sem_reint:
+        print("ouro:", len(S), "ok:", int((S.status_imagem == "ok").sum()), "| reinterpretação e chave NÃO tocadas (--sem-reint)")
+    else:
+        reint, key = blind_reinterpretation(gold, frac=0.15, seed=20261211)
+        R = build(reint, P / "reinterpretacao_15pct", "unit_id", reint.reint_id.tolist())
+        kd = REF / "chave_NAO_ABRIR"; kd.mkdir(exist_ok=True)
+        key.to_csv(kd / "reinterpretacao_chave.csv", index=False)
+        print("ouro:", len(S), "ok:", int((S.status_imagem == "ok").sum()), "| reinterpretação:", len(R))
 else:
     q = pd.read_csv(REF / "fila_revisao.csv")
     S = build(q, REF / "pacote_revisao_prata", "unit_id", q.unit_id.tolist())

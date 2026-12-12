@@ -11,7 +11,9 @@ Parametrizado para rodar contra a PRATA agora (PROVISÓRIO) e contra o OURO depo
                           de cada produto é o consenso alto refeito SEM o voto daquele produto (mesma regra: todos os demais
                           votos disponíveis concordam, >= 2 votos, incerteza < 0,3). Menos circular, mas ainda dependente
                           (os outros votos são dNBR, MCD64A1, FIRMS e os outros produtos). PROVISÓRIO.
-  --referencia ouro       rótulos da interpretação cega do Nauber (--rotulos; padrão
+  --referencia ia         interpretação por assistente de IA (NÃO é ouro): delega a scripts/avaliar_referencia_amostral.py
+                          (estimadores do desenho; saídas em eval/referencia_ia/, referencia=ia_NAO_OURO).
+  --referencia ouro       (delegado a scripts/avaliar_referencia_amostral.py; saídas em eval/referencia_ouro/) rótulos da interpretação cega do Nauber (--rotulos; padrão
                           data/reference/benchmark/pacote_interpretacao/interpretacao.csv, colunas unit_id e ref_queimado
                           1/0/NI). NI = não resposta (excluída). Métricas ponderadas pelos pesos amostrais (sample_master.csv,
                           coluna weight; --sem-pesos desliga). Se o arquivo não existir ou ref_queimado estiver vazio, o
@@ -90,12 +92,20 @@ def audit(d, ycol, tag, extra, boot, weighted=False):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--referencia", choices=["prata", "prata_loo", "ouro"], default="prata")
+    ap.add_argument("--referencia", choices=["prata", "prata_loo", "ouro", "ia"], default="prata")
     ap.add_argument("--rotulos", default=None, help="CSV/parquet com unit_id e ref_queimado (ouro) ou rotulo_prata (prata)")
     ap.add_argument("--conjunto", choices=["chips900", "prata_total", "pool_24000"], default="chips900")
     ap.add_argument("--sem-pesos", action="store_true"); ap.add_argument("--boot", type=int, default=1000)
     ap.add_argument("--out", default=str(ROOT / "eval" / "fase5_auditoria_produtos"))
     a = ap.parse_args(); t0 = time.time()
+    if a.referencia in ("ouro", "ia"):
+        # Referências amostrais (ouro humano ou IA): estimadores do desenho (pesos N_h/n'_h, NI = não resposta,
+        # bootstrap estratificado) em scripts/avaliar_referencia_amostral.py, que também avalia MCD64A1, modelos,
+        # área e conformal. Saídas em eval/referencia_<ouro|ia>/.
+        import subprocess
+        cmd = [sys.executable, str(ROOT / "scripts" / "avaliar_referencia_amostral.py"), "--referencia", a.referencia]
+        if a.rotulos: cmd += ["--rotulos", a.rotulos]
+        sys.exit(subprocess.call(cmd))
     M = pd.read_parquet(SP / "manifest_unidades.parquet")[["unit_id", "block"]]
     if a.referencia == "prata_loo":
         a.conjunto = "pool_24000"  # a sensibilidade só faz sentido no pool inteiro (nas 900 o consenso já é unânime)

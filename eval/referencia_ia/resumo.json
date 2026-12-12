@@ -1,0 +1,147 @@
+{
+ "referencia": "ia_NAO_OURO",
+ "rotulos": "/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/data/reference/benchmark/pacote_interpretacao/interpretacao_ia.csv",
+ "aviso": "Referencia interpretada por assistente de IA (NAO e ouro humano cego). Metricas servem como ensaio do pipeline e comparacao humano x IA; nao substituem o ouro.",
+ "n_unidades": 600,
+ "n_validas": 571,
+ "ni": 29,
+ "queimadas_ref": 17,
+ "replicas_bootstrap": 2000,
+ "area_unidade_ha": 0.08941989393904237,
+ "area_total": {
+  "referencia": "ia_NAO_OURO",
+  "agrupamento": "geral",
+  "grupo": "todos",
+  "area_ha": 16004236.373888375,
+  "area_ic95_lo_boot": 7363287.881341306,
+  "area_ic95_hi_boot": 26049507.023305487,
+  "area_dominio_ha": 427782493.8278016,
+  "n": 571,
+  "pos": 17,
+  "fracao_queimada": 0.0374120882,
+  "area_ep_analitico_ha": 4766792.538276268,
+  "area_ic95_lo_analitico": 6661322.99886689,
+  "area_ic95_hi_analitico": 25347149.74890986
+ },
+ "produtos_geral": [
+  {
+   "mapa": "MapBiomas_Fogo_c5.1",
+   "n": 571,
+   "n_sem_cobertura": 0,
+   "pos_ref": 17,
+   "f1": 0.3995482801,
+   "f1_ic95_lo": 0.1119180421,
+   "f1_ic95_hi": 0.6180951608,
+   "ua": 0.350887629,
+   "ua_ic95_lo": 0.0868858135,
+   "ua_ic95_hi": 0.6190794985,
+   "pa": 0.4638783395,
+   "pa_ic95_lo": 0.1242488235,
+   "pa_ic95_hi": 0.7800644282
+  },
+  {
+   "mapa": "FireCCI51",
+   "n": 316,
+   "n_sem_cobertura": 255,
+   "pos_ref": 14,
+   "f1": 0.5850644474,
+   "f1_ic95_lo": 0.1950513006,
+   "f1_ic95_hi": 0.8221634431,
+   "ua": 0.6848742282,
+   "ua_ic95_lo": 0.243913531,
+   "ua_ic95_hi": 0.9900804562,
+   "pa": 0.5106457596,
+   "pa_ic95_lo": 0.1476184416,
+   "pa_ic95_hi": 0.8122497595
+  },
+  {
+   "mapa": "FireCCIS311",
+   "n": 474,
+   "n_sem_cobertura": 97,
+   "pos_ref": 17,
+   "f1": 0.5198925749,
+   "f1_ic95_lo": 0.2260151712,
+   "f1_ic95_hi": 0.7304054104,
+   "ua": 0.4184096415,
+   "ua_ic95_lo": 0.1547914185,
+   "ua_ic95_hi": 0.6687763228,
+   "pa": 0.686367101,
+   "pa_ic95_lo": 0.36239199,
+   "pa_ic95_hi": 0.9013493568
+  },
+  {
+   "mapa": "MCD64A1",
+   "n": 571,
+   "n_sem_cobertura": 0,
+   "pos_ref": 17,
+   "f1": 0.5032852125,
+   "f1_ic95_lo": 0.1921736928,
+   "f1_ic95_hi": 0.7278478601,
+   "ua": 0.4463835826,
+   "ua_ic95_lo": 0.1495268777,
+   "ua_ic95_hi": 0.7280099822,
+   "pa": 0.5768130067,
+   "pa_ic95_lo": 0.236671019,
+   "pa_ic95_hi": 0.8334889278
+  }
+ ],
+ "modelos_geral_todos_rotulos": [
+  {
+   "modelo": "aef_logreg",
+   "f1": 0.3668539195,
+   "f1_ic95_lo": 0.1677704856,
+   "f1_ic95_hi": 0.5472120453,
+   "ua": 0.243450996,
+   "pa": 0.7439599005
+  },
+  {
+   "modelo": "clay_lora",
+   "f1": 0.5678190897,
+   "f1_ic95_lo": 0.3438514576,
+   "f1_ic95_hi": 0.7456100094,
+   "ua": 0.4096433651,
+   "pa": 0.9249831201
+  },
+  {
+   "modelo": "dnbr_fixo_027",
+   "f1": 0.1995448739,
+   "f1_ic95_lo": 0.0930739831,
+   "f1_ic95_hi": 0.3054157933,
+   "ua": 0.1122254852,
+   "pa": 0.8991380954
+  },
+  {
+   "modelo": "dnbr_limiar_tr",
+   "f1": 0.1932816722,
+   "f1_ic95_lo": 0.0902725237,
+   "f1_ic95_hi": 0.2979984743,
+   "ua": 0.1082788212,
+   "pa": 0.8991380954
+  },
+  {
+   "modelo": "prithvi_lora",
+   "f1": 0.5000624475,
+   "f1_ic95_lo": 0.2773510339,
+   "f1_ic95_hi": 0.6782467087,
+   "ua": 0.3426535472,
+   "pa": 0.9249831201
+  },
+  {
+   "modelo": "terramind_lora",
+   "f1": 0.4354590862,
+   "f1_ic95_lo": 0.2106383387,
+   "f1_ic95_hi": 0.6211746514,
+   "ua": 0.3031569889,
+   "pa": 0.7726583893
+  },
+  {
+   "modelo": "unet_scratch",
+   "f1": 0.2064919837,
+   "f1_ic95_lo": 0.1019562565,
+   "f1_ic95_hi": 0.3112262156,
+   "ua": 0.1152339876,
+   "pa": 0.9924467468
+  }
+ ],
+ "tempo_s": 12.1
+}

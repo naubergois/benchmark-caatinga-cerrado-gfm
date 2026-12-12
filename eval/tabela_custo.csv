@@ -17,3 +17,8 @@ clay_v1_base,lora_r8_fase5_conformal_80pct_treino,92.55,0.45,M4 MPS,0.185,,,,0
 prithvi_eo2_300m,lora_r8_fase5_conformal_80pct_treino,305.08,1.19,M4 MPS,0.156,,,,0
 alphaearth_64d,logistic_fase5_conformal,6.5e-05,6.5e-05,M4 CPU,0.0,,,,0
 produtos_operacionais,auditoria_fase5_sem_treino,0.0,0.0,M4 CPU,0.0,,,,0
+prithvi_eo2_300m,lora_r8_treino_prata900_pred_ouro600_5orc,305.08,1.19,M4 MPS,0.114,,,,0
+clay_v1_base,lora_r8_treino_prata900_pred_ouro600_5orc,92.55,0.45,M4 MPS,0.109,,,,0
+terramind_1_0_base,lora_r8_treino_prata900_pred_ouro600_5orc,87.37,0.45,M4 MPS,0.045,,,,0
+unet_resnet34,scratch_treino_prata900_pred_ouro600_5orc,24.49,24.49,M4 MPS,0.059,,,,0
+alphaearth_64d,logistic_treino_prata900_pred_ouro600_5orc,6.5e-05,6.5e-05,M4 CPU,0.0,,,,0
