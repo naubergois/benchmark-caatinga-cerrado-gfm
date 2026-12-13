@@ -1,0 +1,2 @@
+grupo,pos_anterior,area_ha_anterior,area_ic95_lo_boot_anterior,area_ic95_hi_boot_anterior,fracao_queimada_anterior,pos_final,area_ha_final,area_ic95_lo_boot_final,area_ic95_hi_boot_final,fracao_queimada_final,delta_pos,delta_area_ha,delta_area_ic95_lo_boot,delta_area_ic95_hi_boot,delta_fracao_queimada,rotulo_referencia
+todos,17,16004000.0000,7363300.0000,26050000.0000,0.0374,11,11396000.0000,3788100.0000,20762000.0000,0.0266,-6,-4608000.0000,-3575200.0000,-5288000.0000,-0.0108,"referência IA, não é ouro humano"

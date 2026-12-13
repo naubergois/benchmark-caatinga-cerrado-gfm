@@ -39,3 +39,6 @@ data/interim/frame_v0_dnbr010/
 
 # chave da reinterpretação cega: retida até o fim da reinterpretação (ver INVENTARIO.md)
 data/reference/benchmark/chave_NAO_ABRIR/
+
+# rótulos por unidade da referência IA final (ficam fora do repo público)
+eval/referencia_ia_final/referencia_ia_final_600.csv
