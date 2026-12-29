@@ -1,0 +1,48 @@
+24-run files encontrados: 24
+Concluido aef_logreg S1 fold0 (max_k=23) t=8.1s
+Concluido aef_logreg S1 fold1 (max_k=28) t=13.9s
+Concluido aef_logreg S1 fold2 (max_k=28) t=20.8s
+Concluido aef_logreg S1 fold3 (max_k=27) t=28.0s
+Concluido aef_logreg S1 fold4 (max_k=26) t=34.8s
+Concluido aef_logreg S4 fora_CE (max_k=28) t=40.4s
+Concluido aef_logreg S4 fora_MA (max_k=21) t=45.1s
+Concluido aef_logreg S4 fora_PI (max_k=14) t=48.1s
+Concluido clay_lora S1 fold0 (max_k=23) t=52.1s
+Concluido clay_lora S1 fold1 (max_k=28) t=57.4s
+Concluido clay_lora S1 fold2 (max_k=28) t=65.5s
+Concluido clay_lora S1 fold3 (max_k=27) t=72.5s
+Concluido clay_lora S1 fold4 (max_k=26) t=78.6s
+Concluido clay_lora S4 fora_CE (max_k=28) t=84.5s
+Concluido clay_lora S4 fora_MA (max_k=21) t=90.0s
+Concluido clay_lora S4 fora_PI (max_k=14) t=93.2s
+Concluido prithvi_lora S1 fold0 (max_k=23) t=98.2s
+Concluido prithvi_lora S1 fold1 (max_k=28) t=104.5s
+Concluido prithvi_lora S1 fold2 (max_k=28) t=111.0s
+Concluido prithvi_lora S1 fold3 (max_k=27) t=117.4s
+Concluido prithvi_lora S1 fold4 (max_k=26) t=123.4s
+Concluido prithvi_lora S4 fora_CE (max_k=28) t=128.9s
+Concluido prithvi_lora S4 fora_MA (max_k=21) t=134.0s
+Concluido prithvi_lora S4 fora_PI (max_k=14) t=137.6s
+CSV principal salvo: 5850 linhas
+Traceback (most recent call last):
+  File "/Volumes/NAUBER/Projetos-internos-movidos/benchmark-caatinga-cerrado-gfm/eval/fase5_conformal/nota_escassez_positivos_kimi/rodar_nota_conformal.py", line 242, in <module>
+    main()
+  File "/Volumes/NAUBER/Projetos-internos-movidos/benchmark-caatinga-cerrado-gfm/eval/fase5_conformal/nota_escassez_positivos_kimi/rodar_nota_conformal.py", line 181, in main
+    L = pd.read_csv(REF / "pacote_interpretacao/interpretacao_ia.csv", dtype=str, keep_default_na=False)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 1880, in _make_engine
+    self.handles = get_handle(
+                   ^^^^^^^^^^^
+  File "/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/.venv/lib/python3.12/site-packages/pandas/io/common.py", line 873, in get_handle
+    handle = open(
+             ^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/naubergois/Projetos/benchmark-caatinga-cerrado-gfm/data/reference/benchmark/pacote_interpretacao/interpretacao_ia.csv'

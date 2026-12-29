@@ -1,0 +1,6 @@
+metodo,folds_IC_nominal_k1,folds_IC_nominal_k2,folds_IC_nominal_k3,H1_confirmada,folds_vies_le_5pp_pos15_23,cob_media_k1_3,cob_media_k15_23,biases_k15_23
+split_lac,5,5,5,False,3,0.8575,0.8625,"{""fold0"": -0.0816, ""fold1"": -0.0465, ""fold2"": 0.0247, ""fold3"": -0.0307, ""fold4"": -0.0531}"
+mondrian_classe,1,2,3,True,4,0.6971,0.9234,"{""fold0"": 0.0473, ""fold1"": -0.0115, ""fold2"": 0.0559, ""fold3"": 0.0478, ""fold4"": -0.0224}"
+mondrian_estrato,5,5,5,False,4,0.8575,0.9212,"{""fold0"": 0.0473, ""fold1"": -0.0115, ""fold2"": 0.0559, ""fold3"": 0.0368, ""fold4"": -0.0224}"
+cluster_bloco,5,5,5,False,4,0.8731,0.8773,"{""fold0"": -0.0377, ""fold1"": -0.0379, ""fold2"": 0.0354, ""fold3"": -0.0214, ""fold4"": -0.0521}"
+beta_binomial,1,2,3,True,2,0.6971,0.9303,"{""fold0"": 0.0588, ""fold1"": -0.0041, ""fold2"": 0.0562, ""fold3"": 0.0507, ""fold4"": -0.0102}"
