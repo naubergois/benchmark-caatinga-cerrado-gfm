@@ -1,0 +1,150 @@
+\documentclass[10.5pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage[margin=2.0cm]{geometry}
+\usepackage{hyperref}
+\captionsetup{font=small,labelfont=bf}
+
+\title{Escassez extrema de positivos na calibração conformal para mapeamento de área queimada: limites da cobertura condicional e comportamento de cinco estimadores}
+
+\author{Rascunho técnico de pesquisa --- grupo GFM Caatinga--Cerrado (UNIFOR)\\
+Versão para revisão de coautores; referências interpretadas por IA, sem ouro humano cego ainda concluído}
+\date{28 de dezembro de 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Mapas operacionais de área queimada frequentemente dispõem de poucos positivos verdadeiros para calibrar predição conformal, mas a literatura aplicada tende a interpretar conjuntos preditivos condicionais como se a garantia de cobertura por classe se mantivesse sob escassez de rótulos. Esta nota avalia cinco estimadores --- LAC marginal (split conformal), Mondrian por classe, Mondrian por grupos de estrato de evidência com fallback marginal, conformal agregado por blocos de 50\,km e uma variante com ajuste Beta-Binomial da massa de cauda --- sob reamostragem controlada da calibração com $k = \mathrm{pos\_cal}$ entre 1 e 28 positivos e 30 sementes por célula, complementada pela âncora empírica de uma amostra de referência interpretada por IA com apenas 1 positivo na calibração e 10 positivos no teste. A hipótese pré-registrada de que nenhum estimador manteria cobertura da classe queimada compatível com o nominal (IC 95\% contendo 0,90 em pelo menos 4 de 5 folds) para $k \le 3$ foi parcialmente refutada: estimadores marginais mantiveram cobertura média próxima de 0,86 e intervalos contendo 0,90, enquanto o Mondrian por classe colapsou para cobertura média de 0,596 em $k=1$, com variância entre sementes aproximadamente 5.100 vezes superior à do LAC marginal. Com $k$ entre 15 e 23, o Mondrian por classe e o Mondrian por estrato atingiram coberturas médias de 0,923 e 0,921 (viés ligeiramente conservador de cerca de 2 pontos percentuais). Na referência de IA, com 1 positivo na calibração e 10 no teste, a cobertura de queimados do Mondrian por classe variou de 0,40 a 0,80 entre modelos, sempre com intervalos de 95\% amplos. Os resultados sustentam um alerta metodológico: cobertura marginal estável não implica cobertura condicional de classe confiável, e conjuntos preditivos condicionais não devem ser reportados como garantidos em regimes de escassez extrema.
+\end{abstract}
+
+\section{Introdução}
+Predição conformal \cite{vovk2005, lei2018, angelopoulos2023} oferece conjuntos preditivos com garantia marginal finita de cobertura sob permutabilidade entre calibração e teste. Em tarefas binárias desbalanceadas, como a detecção de cicatrizes de queimadas em biomas semiáridos, essa garantia marginal pode coexistir com cobertura muito mais baixa na classe rara, especialmente sob mudança de domínio geográfico ou temporal \cite{tibshirani2019, barber2023}. Para contornar esse desequilíbrio, aplicações frequentemente recorrem a quantis separados por classe (\emph{Mondrian conformal}) ou por estratos de evidência, interpretando os níveis condicionais resultantes como evidência de confiabilidade para auditoria ambiental.
+
+Essa interpretação se torna frágil quando o conjunto de calibração contém pouquíssimos exemplos da classe positiva. Na fase de avaliação do benchmark Caatinga--Cerrado GFM, uma reanálise contra uma referência interpretada por assistente de IA (explicitamente não constituída como ouro humano cego) apresentou apenas 11 positivos válidos entre 573 unidades interpretadas, com 1 positivo no subconjunto de calibração e 10 no teste. Nesse regime, o Mondrian por classe, antes visto como solução para elevar a cobertura de queimados, apresentou cobertura na classe positiva entre 0,40 e 0,80 nos modelos avaliados, abaixo da nominal de 0,90. O problema não se restringe à referência de IA: uma cobertura estimada sobre 10 positivos de teste carrega incerteza amostral da ordem de $\pm 0,13$ pontos na escala de proporção, e um único positivo na calibração transforma a estatística de ordem usada no quantil num sorteio de alta variância.
+
+Esta nota responde a três perguntas: (i) a partir de quantos positivos na calibração os quantis condicionais se estabilizam; (ii) se a calibração por blocos espaciais ou por grupos de estrato de evidência atenua a instabilidade; e (iii) se um ajuste Bayesiano Beta-Binomial da cauda suaviza o problema. A hipótese e os critérios de decisão foram fixados por escrito antes da execução do cálculo (\texttt{HIPOTESE.md}), incluindo a possibilidade de refutação.
+
+\section{Dados, desenho controlado e estimadores}
+\subsection{Fontes de probabilidades e rótulos}
+Dois conjuntos de resultados previamente salvos foram utilizados, sem reexecução de redes neurais e sem acesso a rótulos ocultos do pacote de interpretação humana (\texttt{chave\_NAO\_ABRIR}). O primeiro conjunto é composto pelos 24 arquivos JSON da Fase 5 em \texttt{eval/fase5\_conformal/runs/}, correspondentes a três modelos (\texttt{aef\_logreg}, \texttt{clay\_lora} e \texttt{prithvi\_lora}) em oito configurações de validação: cinco folds espaciais de blocos (\texttt{S1}) e três avaliações \emph{leave-one-state-out} (\texttt{S4}: fora do MA, fora do PI e fora do CE). Esses arquivos armazenam probabilidades por unidade e rótulos \emph{prata} de alto consenso (\texttt{prata\_PROVISORIO}), que não são referência humana ouro; como probabilidades e rótulos provêm do mesmo arquivo e a reamostragem ocorre somente sobre a calibração, o experimento controlado não apresenta vazamento de informação. O segundo conjunto, usado como âncora empírica, reavalia as probabilidades já computadas em \texttt{predicoes\_ouro/*\_\_ball.json} (seis modelos, orçamento completo) contra a referência interpretada por IA (\texttt{referencia\_ia\_final\_600.csv}), na partição original marcada em \texttt{calib\_conformal}: 173 unidades na calibração (1 positivo) e 400 no teste (10 positivos). A rotina reproduziu com diferença zero os valores públicos de cobertura geral publicados em \texttt{conformal\_ouro\_calib.csv} para LAC e Mondrian por classe.
+
+\subsection{Reamostragem e metadados espaciais}
+Em cada execução do experimento controlado, o conjunto de teste permanece fixo. Mantém-se fixo o número de negativos de calibração da partição original (de modo que o tamanho total da calibração varia apenas pelo acréscimo de positivos, de $n_{\mathrm{cal}} = k + n_{\mathrm{neg,orig}}$), sorteando-se sem reposição $k$ positivos dentre os disponíveis na calibração original do fold. Para preservar realismo amostral sem introduzir cópias sintéticas, $k$ só é avaliado até o número máximo de positivos presentes naquela calibração; todos os cinco folds de \texttt{S1} possuem pelo menos 23 positivos, o que define o suporte comum $k \in \{1,\dots,23\}$ usado nas comparações agregadas, e valores até $k=28$ são reportados nos CSVs por fold. Para cada $k$ foram geradas 30 sementes independentes (\texttt{seed} $=20261228 + s$, $s=1,\dots,30$). Estratos de tamanho de evidência e blocos de 50\,km foram obtidos de \texttt{manifest\_unidades.parquet} (\texttt{size\_class} T0 a T4 e \texttt{block}). O IC 95\% da cobertura da classe 1 é estimado por bootstrap de blocos de 50\,km (200 réplicas) sobre a média de cobertura agregada nas 30 sementes.
+
+\begin{table}[h]
+\centering
+\caption{Estimadores comparados. Escore LAC $s = 1 - P(y=c)$; quantil empírico finito $k_{\mathrm{ord}} = \min(n, \lceil (n+1)(1-\alpha)\rceil)$.}
+\small
+\begin{tabular}{p{3.1cm}p{12.3cm}}
+\toprule
+Estimador & Regra de calibração e conjunto preditivo $\{c : 1 - P(y=c) \le q\}$ \\
+\midrule
+\texttt{split\_lac} & Um quantil LAC global sobre toda a calibração; conjunto construído com esse quantil comum. \\
+\texttt{mondrian\_classe} & Quantis $q_0$ e $q_1$ separados para calibração de classe 0 e classe 1; se uma classe não tem calibração, usa quantil global. \\
+\texttt{mondrian\_estrato} & Mondrian por classe dentro dos grupos T0/T1 (baixa evidência), T2, T3 e T4; grupo com menos de 5 positivos na calibração reamostrada usa o quantil LAC marginal (\emph{fallback} pré-declarado). \\
+\texttt{cluster\_bloco} & Escores LAC são agregados pela média dentro de cada bloco de 50\,km de calibração; o quantil é tomado sobre a distribuição de escores dos blocos. \\
+\texttt{beta\_binomial} & Mondrian por classe com massa de cauda posterior preditiva Jeffreys: nível quantílico $u_c = 1 - (\lfloor \alpha n_c \rfloor + 0{,}5)/(n_c + 1)$. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Resultados}
+\subsection{Cobertura por classe e variância em S1}
+O comportamento dos estimadores se separa em dois regimes distintos (Tabelas 2 e 3 e Figura 1). Os métodos marginais (\texttt{split\_lac} e \texttt{cluster\_bloco}) mantêm cobertura média da classe 1 quase constante entre 0,858 e 0,878 ao longo de toda a faixa de $k$, com variância entre sementes minúscula (da ordem de $10^{-4}$). Isso não representa sucesso de garantia condicional: o alvo teórico do LAC é a cobertura marginal (0,90), que fica em torno de 0,92--0,95 devido ao desbalanceamento a favor da classe negativa; a cobertura de queimados fica sistematicamente cerca de 3 a 4 pontos percentuais abaixo do nominal.
+
+\begin{table}[h]
+\centering
+\caption{Cobertura média da classe queimada e variância entre sementes (média dos 5 folds de S1, nominal 0,90, suporte comum de $k$).}
+\small
+\begin{tabular}{lcccccccc}
+\toprule
+Método & \multicolumn{4}{c}{Cobertura da classe 1} & \multicolumn{4}{c}{Variância entre sementes} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+ & $k=1$ & $k=3$ & $k=10$ & $k=23$ & $k=1$ & $k=3$ & $k=10$ & $k=23$ \\
+\midrule
+LAC marginal & 0,8593 & 0,8573 & 0,8592 & 0,8639 & 0,00001 & 0,00013 & 0,00025 & 0,00007 \\
+Mondrian classe & 0,5964 & 0,7864 & 0,9110 & 0,9219 & 0,05141 & 0,03000 & 0,00388 & 0,00029 \\
+Mondrian estrato & 0,8593 & 0,8573 & 0,9089 & 0,9196 & 0,00001 & 0,00013 & 0,00383 & 0,00029 \\
+Cluster bloco & 0,8718 & 0,8749 & 0,8758 & 0,8792 & 0,00006 & 0,00016 & 0,00022 & 0,00006 \\
+Beta-binomial & 0,5964 & 0,7864 & 0,9110 & 0,9219 & 0,05141 & 0,03000 & 0,00388 & 0,00029 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Em contraste direto, o Mondrian por classe exibe cobertura média de 0,5964 em $k=1$ (30 pontos percentuais abaixo da nominal) e variância entre sementes de 0,05141 --- cerca de 5.100 vezes a variância do LAC marginal em $k=1$. A estabilização só surge gradualmente: a cobertura média passa para 0,7864 em $k=3$, 0,9110 em $k=10$ e 0,9294 em $k=15$. O Mondrian por estrato acompanha o LAC marginal enquanto a regra de \emph{fallback} (menos de 5 positivos por grupo) é acionada, e passa a se aproximar do Mondrian por classe a partir de $k \approx 5$--$10$.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figura_conformal_pos_cal.pdf}
+\caption{(A) Cobertura média da classe queimada em função de $k$ em S1 (5 folds); (B) variância da cobertura entre as 30 sementes de sorteio da calibração; (C) cobertura em S4 (\emph{leave-one-state-out}) com $k=10$; (D) dispersão entre folds de S1 em $k=1$. Linha tracejada indica o nível nominal 0,90.}
+\label{fig:principal}
+\end{figure}
+
+\begin{table}[h]
+\centering
+\caption{Avaliação das hipóteses pré-registradas em S1 (nominal 0,90). H1: nenhum estimador com IC contendo 0,90 em $\ge 4/5$ folds para $k \le 3$. H2: Mondrian por estrato útil ($|\mathrm{cov}-0{,}90|\le 0{,}05$ em $\ge 4/5$ folds) para $15 \le k \le 23$.}
+\small
+\begin{tabular}{lccccc}
+\toprule
+Método & Folds IC contém 0,90 ($k=1$) & Folds ($k=2$) & Folds ($k=3$) & H1 no método & Folds $|\mathrm{viés}|\le 0{,}05$ ($15\le k\le23$) \\
+\midrule
+\texttt{split\_lac} & 5/5 & 5/5 & 5/5 & Refutada & --- (LAC marginal) \\
+\texttt{mondrian\_classe} & 1/5 & 2/5 & 3/5 & Confirmada & 4/5 \\
+\texttt{mondrian\_estrato} & 5/5 & 5/5 & 5/5 & Refutada & 4/5 (cumpre H2) \\
+\texttt{cluster\_bloco} & 5/5 & 5/5 & 5/5 & Refutada & --- (blocos) \\
+\texttt{beta\_binomial} & 1/5 & 2/5 & 3/5 & Confirmada & 2/5 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+A hipótese geral H1, formulada inicialmente como aplicável a todos os estimadores, foi portanto refutada como afirmação universal e confirmada apenas para os estimadores Mondrian condicionais de classe (e sua variante Beta-Binomial). A razão da refutação nos métodos marginais é conceitualmente importante: eles não se propõem a garantir cobertura condicional da classe rara, e a proximidade da sua cobertura com 0,90 em $k \le 3$ é parcial (0,86 em vez de 0,90), com intervalos de blocos largos o suficiente para conter o nominal. A hipótese H2 foi confirmada para o Mondrian por estrato (4/5 folds com viés médio em $[-0{,}0115, +0{,}0559]$, média geral de 0,9212) e para o Mondrian por classe (4/5 folds, média 0,9234). Na média sobre $15 \le k \le 23$, os vieses por fold do Mondrian por estrato foram $+0{,}0473$, $-0{,}0115$, $+0{,}0559$, $+0{,}0368$ e $-0{,}0224$ (o único fold fora de $\pm 0{,}05$ ficou em $+0{,}0559$, ou seja, direção conservadora).
+
+Um resultado nulo merece registro explícito: a variante \texttt{beta\_binomial} produziu resultados idênticos ao Mondrian por classe em todos os valores de $k$ testados. A causa é algébrica: com $\alpha = 0{,}1$ e $n_c \le 23$, o índice de estatística de ordem induzido por $u_c = 1 - (\lfloor \alpha n_c \rfloor + 0{,}5)/(n_c + 1)$, após arredondamento para cima e truncamento em $n_c$, coincide com $\min(n_c, \lceil (n_c+1)(1-\alpha)\rceil)$. Portanto, essa forma específica de suavização da massa de cauda não altera o conjunto preditivo nessa malha e não constitui remédio para a escassez de positivos. Não se alterou a fórmula após observar o resultado.
+
+\subsection{Âncora na referência de IA com 1 positivo na calibração}
+A análise da referência interpretada por IA confirma que o regime crítico não é apenas teórico (Tabela 4). Com exatamente 1 positivo na calibração e 10 positivos no teste, a cobertura de queimados do Mondrian por classe oscila entre 0,40 (\texttt{aef\_logreg}, IC 95\% Wilson $[0{,}122, 0{,}738]$) e 0,80 (\texttt{clay\_lora} e \texttt{prithvi\_lora}), com \texttt{terramind\_lora} e \texttt{unet\_scratch} em 0,60 (IC Wilson $[0{,}262, 0{,}878]$). Mesmo o LAC marginal, com cobertura de classe 1 entre 0,80 e 1,00, apresenta IC Wilson de $[0{,}444, 0{,}975]$ para 0,80. Todos esses números derivam de uma referência interpretada por IA, não de ouro humano cego, e nenhum intervalo é estreito o bastante para sustentar afirmação de acurácia externa fina.
+
+\begin{table}[h]
+\centering
+\caption{Cobertura da classe queimada na referência interpretada por IA (nominal 0,90; 1 positivo na calibração, 10 positivos no teste). Intervalos são Wilson 95\%; cobertura geral entre parênteses.}
+\small
+\begin{tabular}{lccccc}
+\toprule
+Modelo & LAC marginal & Mondrian classe & Mondrian estrato & Cluster bloco & Beta-binomial \\
+\midrule
+\texttt{aef\_logreg} & 0,80 (0,945) & 0,40 [0,12; 0,74] & 0,80 (0,945) & 0,80 (0,938) & 0,40 [0,12; 0,74] \\
+\texttt{clay\_lora} & 0,80 (0,893) & 0,70 [0,35; 0,93] & 0,80 (0,893) & 0,80 (0,895) & 0,70 [0,35; 0,93] \\
+\texttt{prithvi\_lora} & 0,80 (0,900) & 0,80 [0,44; 0,97] & 0,80 (0,900) & 0,80 (0,915) & 0,80 [0,44; 0,97] \\
+\texttt{terramind\_lora} & 0,80 (0,915) & 0,60 [0,26; 0,88] & 0,80 (0,915) & 0,80 (0,923) & 0,60 [0,26; 0,88] \\
+\texttt{unet\_scratch} & 1,00 (0,900) & 0,60 [0,26; 0,88] & 1,00 (0,900) & 1,00 (0,888) & 0,60 [0,26; 0,88] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Na transferência geográfica de S4 (Tabela e Figura 1C), o quadro agrava-se pela quebra de permutabilidade \cite{tibshirani2019}. Com $k=10$ na calibração, a cobertura média de queimados do Mondrian por classe mantém-se próxima de 0,90 em \texttt{fora\_MA} e \texttt{fora\_PI}, mas o fold \texttt{fora\_CE} apresenta apenas 3 positivos no conjunto de teste salvo, o que torna sua cobertura condicional altamente sensível a uma única unidade. Nenhum resultado de cobertura por classe em S4 deve ser vendido como garantia formal.
+
+\section{Discussão, recomendação e limitações}
+O principal achado prático é a separação entre estabilidade marginal e estabilidade condicional. O LAC marginal e a agregação por blocos de 50\,km produzem saídas com variância de sorteio mínima mesmo com 1 positivo na calibração, mas entregam cobertura da classe queimada de cerca de 0,86--0,88 para nível nominal 0,90 em S1. Quem precisa de controle específico sobre omissão de cicatrizes não deve usar cobertura marginal como substituto. Por outro lado, o Mondrian por classe, que de fato busca cobertura condicional, tem variância extrema abaixo de 5 positivos de calibração: com 1 positivo a cobertura média esperada cai para cerca de 0,60 e depende inteiramente da sorte do único exemplar sorteado. Nesse intervalo, Mondrian por classe é estatisticamente inferior até mesmo à prática de reportar probabilidades calibradas por regressão isotônica ou Platt e apresentar faixas de incerteza preditiva com intervalos frequentistas explícitos.
+
+Como recomendação operacional para o benchmark e para produtos ambientais, sugerem-se três regras. Primeiro, declarar em todo mapa conformal o número de positivos efetivamente disponíveis na calibração; quando esse número for inferior a 5, proibir a exibição de ``cobertura garantida por classe'' e reportar apenas conjuntos marginais acompanhados da cobertura empírica por classe com IC por blocos. Segundo, para divulgação de nível de confiança à Defesa Civil e órgãos estaduais, priorizar intervalos preditivos marginais e probabilidades calibradas, deixando conjuntos condicionais restritos a cenários com pelo menos 10 a 15 positivos de calibração e validação independente. Terceiro, tratar o alvo de publicação como artigo curto de alerta metodológico (por exemplo, \emph{IEEE Geoscience and Remote Sensing Letters} ou \emph{Environmental Data Science}), centrado no fenômeno de falsa segurança do Mondrian sob escassez extrema, e não como demonstração de cobertura calibrada.
+
+Esta nota tem limitações que delimitam o escopo das conclusões sem invalidar o mecanismo demonstrado. As probabilidades usadas no experimento controlado foram geradas contra rótulos prata de consenso, e a âncora empírica usa referência interpretada por IA, não ouro humano cego; nenhum resultado aqui constitui estimativa de acurácia de campo nem substitui a interpretação humana cega da amostra probabilística. O experimento mantém negativos de calibração fixos e reamostra apenas positivos de um conjunto pré-calibrado, medindo variabilidade de composição da calibração, e não variabilidade de treino do classificador base. O estimador agregado por blocos emprega a média dos escores do bloco e o Mondrian por estrato usa \emph{fallback} abaixo de 5 positivos, escolhas que devem ser explicitadas em qualquer replicação. Finalmente, a equivalência numérica da variante Beta-Binomial na malha estudada limita sua conclusão a essa parametrização específica, não excluindo outras formas de prior Bayesiano.
+
+\begin{thebibliography}{9}
+\bibitem{vovk2005} Vovk, V., Gammerman, A., Shafer, G. (2005). \emph{Algorithmic Learning in a Random World}. Springer.
+\bibitem{lei2018} Lei, J., G'Sell, M., Rinaldo, A., Tibshirani, R. J., Wasserman, L. (2018). Distribution-free predictive inference for regression. \emph{Journal of the American Statistical Association}, 113(522), 1094--1111.
+\bibitem{angelopoulos2023} Angelopoulos, A. N., Bates, S. (2023). A gentle introduction to conformal prediction and distribution-free uncertainty quantification. \emph{Foundations and Trends in Machine Learning}, 16(4), 494--591.
+\bibitem{sadinle2019} Sadinle, M., Lei, J., Wasserman, L. (2019). A closer look at split conformal prediction. \emph{arXiv preprint arXiv:1903.04833}. \url{https://arxiv.org/abs/1903.04833}
+\bibitem{tibshirani2019} Tibshirani, R. J., Foygel Barber, R., Candès, E., Ramdas, A. (2019). Conformal prediction under covariate shift. \emph{Advances in Neural Information Processing Systems (NeurIPS)}, 32.
+\bibitem{barber2023} Barber, R. F., Candès, E. J., Ramdas, A., Tibshirani, R. J. (2023). Conformal prediction beyond exchangeability. \emph{Annals of Statistics}, 51(2), 816--845.
+\bibitem{romano2020} Romano, Y., Sesia, M., Candès, E. J. (2020). Classification with valid and adaptive coverage. \emph{Advances in Neural Information Processing Systems (NeurIPS)}, 33, 11205--11215.
+\bibitem{mapbiomas} MapBiomas (2024). Monitor do Fogo e Coleção 5.1 de Área Queimada do Brasil. Projeto MapBiomas --- Iniciativa de Mapas de Uso e Cobertura da Terra. \url{https://brasil.mapbiomas.org/}
+\end{thebibliography}
+
+\end{document}

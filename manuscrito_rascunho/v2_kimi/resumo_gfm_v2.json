@@ -1,0 +1,92 @@
+{
+  "ai_reference": {
+    "n_valid": 573,
+    "pos": 11,
+    "ni": 27,
+    "n_blocks": 230,
+    "repro_max_err": 4.909842697276012e-05,
+    "models_all": {
+      "clay_lora": {
+        "orcamento": "all",
+        "f1": 0.47147996020096855,
+        "ci95_estrat_lo": 0.207970171185805,
+        "ci95_estrat_hi": 0.6639940729656956,
+        "ci95_bloco_lo": 0.1104670883500568,
+        "ci95_bloco_hi": 0.7233056057931756,
+        "n_blocos_50km": 230
+      },
+      "terramind_lora": {
+        "orcamento": "all",
+        "f1": 0.4297618437600077,
+        "ci95_estrat_lo": 0.1822208941896837,
+        "ci95_estrat_hi": 0.6201898546503868,
+        "ci95_bloco_lo": 0.09955403335243727,
+        "ci95_bloco_hi": 0.6718020808253719,
+        "n_blocos_50km": 230
+      },
+      "prithvi_lora": {
+        "orcamento": "all",
+        "f1": 0.4106322940373541,
+        "ci95_estrat_lo": 0.17363937834607698,
+        "ci95_estrat_hi": 0.5999538961759384,
+        "ci95_bloco_lo": 0.09112190885421975,
+        "ci95_bloco_hi": 0.6616626072581747,
+        "n_blocos_50km": 230
+      },
+      "aef_logreg": {
+        "orcamento": "all",
+        "f1": 0.3044572725435753,
+        "ci95_estrat_lo": 0.10286125935859046,
+        "ci95_estrat_hi": 0.486428648775204,
+        "ci95_bloco_lo": 0.040808216708451625,
+        "ci95_bloco_hi": 0.5477969783329577,
+        "n_blocos_50km": 230
+      },
+      "unet_scratch": {
+        "orcamento": "all",
+        "f1": 0.1521172779844773,
+        "ci95_estrat_lo": 0.0542014216068616,
+        "ci95_estrat_hi": 0.2539917321230398,
+        "ci95_bloco_lo": 0.02758108912382639,
+        "ci95_bloco_hi": 0.2951217395535836,
+        "n_blocos_50km": 230
+      },
+      "dnbr_fixo_027": {
+        "orcamento": "all",
+        "f1": 0.16240827846579808,
+        "ci95_estrat_lo": 0.0586865932791838,
+        "ci95_estrat_hi": 0.2698708614609935,
+        "ci95_bloco_lo": 0.03002453987225516,
+        "ci95_bloco_hi": 0.3195490061714367,
+        "n_blocos_50km": 230
+      },
+      "dnbr_limiar_tr": {
+        "orcamento": "all",
+        "f1": 0.15717374628590136,
+        "ci95_estrat_lo": 0.05687392764913736,
+        "ci95_estrat_hi": 0.26205054795059973,
+        "ci95_bloco_lo": 0.029029602567655525,
+        "ci95_bloco_hi": 0.31006568425679276,
+        "n_blocos_50km": 230
+      }
+    }
+  },
+  "s2": {
+    "n_train": 505,
+    "pos_train": 83,
+    "n_test": 379,
+    "pos_test": 88,
+    "n_blocks_test": 189,
+    "n_blocks_known": 143,
+    "n_blocks_unseen": 46,
+    "known": {
+      "n": 305,
+      "pos": 75
+    },
+    "unseen": {
+      "n": 74,
+      "pos": 13
+    },
+    "repro_max_err": 0.0
+  }
+}
