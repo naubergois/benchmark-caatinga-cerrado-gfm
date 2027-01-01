@@ -7,7 +7,7 @@ Este guia é para **uma pessoa só** interpretar as unidades da amostra ouro (e,
 > **Regras de ouro**
 > 1. Você vê **só imagem Sentinel-2 e focos FIRMS**. Nenhum produto (MapBiomas Fogo, MCD64A1, FireCCI) aparece no pacote. **Não abra** esses produtos, nem `sample_master.csv`, `estratos.csv`, `prerotulos_prata.parquet` ou `chave_NAO_ABRIR/` antes de terminar a interpretação **e** a reinterpretação.
 > 2. Interprete **todas** as unidades ouro, inclusive as "fáceis". A fila "só o incerto" vale apenas para o pool prata (PROTOCOLO §10.2).
-> 3. Siga a ordem dos IDs (U0001, U0002, …), que já é aleatória. Comece pelo **lote 1** (`lote=1` no `interpretacao.csv`; 450 unidades); o lote 2 completa 600. O lote 1 sozinho já é uma amostra estratificada válida.
+> 3. Filtre a coluna `lote` de `interpretacao.csv`. Siga a ordem crescente dos IDs dentro do **lote 1** (449 unidades) e depois dentro do **lote 2** (151 unidades). Os lotes estão intercalados na planilha. Mantenha as linhas inteiras e preserve a ordem original ao salvar. O lote 1 sozinho já é uma amostra estratificada válida.
 > 4. Na dúvida, registre a dúvida (confiança 1 e observação). **Não** consulte produto nenhum para desempatar.
 
 ## 1. O que você recebe
@@ -107,7 +107,7 @@ As escalas de cor são **fixas** e iguais no pré e no pós. Assim, uma mudança
 
 ## 8. Tempo por unidade e ritmo
 
-- **Meta:** 1–2 min por unidade pela ficha, e 3–4 min nos casos difíceis abertos no QGIS. Para 600 unidades, isso dá **~12–18 h**; o lote 1 (450) leva ~9–14 h. A reinterpretação (90) toma ~2–3 h.
+- **Meta:** 1–2 min por unidade pela ficha, e 3–4 min nos casos difíceis abertos no QGIS. Para 600 unidades, isso dá **~12–18 h**; o lote 1 (449) leva ~9–14 h. A reinterpretação (90) toma ~2–3 h.
 - **Ritmo:** blocos de 45–60 min com pausa. Registre os minutos por bloco na coluna `minutos` (média do bloco por unidade, se preferir), que alimenta a tabela de custo do protocolo.
 - **Calibração inicial:** antes de começar, use 10–20 unidades **do pool prata** (`pacote_revisao_prata/`) como treino do olho, e não unidades ouro.
 
